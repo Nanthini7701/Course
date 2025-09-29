@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webwave</title>
+  <link rel="stylesheet" href="CSS/live.css"> 
+  
+</head>
+<body>
+
+  
+  <!-- Navbar -->
+  <div class="top-navbar">
+    <div class="nav-logo">Webwave</div>
+    <!-- 🔍 Search Bar -->
+  <div class="search-bar">
+    <input type="text" placeholder="Search...">
+    <button type="button">Search</button>
+  </div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="Course.html">Courses</a>
+      <a href="Live.html">Live Learning</a>
+      <a href="Plans.html">Plans</a>
+      <a href="About.html">About</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn-login" onclick="openPopup('login')">Log In</button>
+      <button class="btn-signup" onclick="openPopup('signup')">Sign Up</button>
+    </div>
+  </div>
+
+  
+
+  <!-- Login Popup -->
+  <div class="popup-overlay" id="loginPopup">
+    <div class="popup-box">
+      <span class="popup-close" onclick="closePopup('login')">&times;</span>
+      <div class="popup-left">
+        <img src="images/loginleft.png" alt="Login Illustration">
+      </div>
+      <div class="popup-right">
+        <h2>Log in to continue your learning journey</h2>
+        <input type="email" placeholder="Enter email">
+        <button class="popup-btn">Continue with Mail</button>
+        <p style="text-align:center; margin:15px 0;">Other Login Options</p>
+        <div class="social-buttons">
+          <button class="btn-google">Continue with Google</button>
+          <button class="btn-facebook">Continue with Facebook</button>
+          <button class="btn-apple">Continue with Apple</button>
+        </div>
+        <p style="text-align:center; margin-top:10px;">Don't have an account? 
+          <a href="#" onclick="switchPopup()">Sign Up</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Signup Popup -->
+  <div class="popup-overlay" id="signupPopup">
+    <div class="popup-box">
+      <span class="popup-close" onclick="closePopup('signup')">&times;</span>
+      <div class="popup-left">
+        <img src="images/loginleft.png" alt="Signup Illustration">
+      </div>
+      <div class="popup-right">
+        <h2>Sign in to continue your learning journey</h2>
+        <input type="text" placeholder="Enter First Name">
+        <input type="text" placeholder="Enter Last Name">
+        <input type="email" placeholder="Enter Email">
+        <button class="popup-btn">Sign In</button>
+        <p style="text-align:center; margin-top:10px;">Already have an account? 
+          <a href="#" onclick="switchPopup()">Log In</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <section class="live-classes-section">
+    <div class="live-header">
+        <h1 class="live-main-title">Live online classes <span class="live-subtitle">Book your seat now</span></h1>
+    </div>
+
+    <div class="live-banner-section green-bg-block">
+        <h3 class="banner-heading">Trending skills</h3>
+    </div>
+
+    <div class="live-card-grid">
+        <div class="course-card live-card" data-class-id="py45">
+            <div class="card-header-visual">
+                <img src="images/blackshirtboy.png" alt="Instructor Dr. A.V Prabhu" class="instructor-image">
+            </div>
+            <div class="card-body">
+                <h4 class="course-title">Python 45 Days programme</h4>
+                <p class="instructor-name">Dr. A.V Prabhu</p>
+                <p class="course-duration">45 days live class</p>
+                <p class="course-price">Just <span class="price-value">₹ 3000</span> only</p>
+                <p class="course-material">Provide material</p>
+                <p class="course-seats">Limited seats are available</p>
+                <button class="btn-book-now" onclick="openLivePopup('py45')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="course-card live-card" data-class-id="da90">
+            <div class="card-header-visual">
+                <img src="images/blueshirtboy.png" alt="Instructor Dr. S.V Anu" class="instructor-image">
+            </div>
+            <div class="card-body">
+                <h4 class="course-title">Data analytics</h4>
+                <p class="instructor-name">Dr. S.V Anu</p>
+                <p class="course-duration">90 days live class</p>
+                <p class="course-price">Just <span class="price-value">₹ 6000</span> only</p>
+                <p class="course-material">Provide material</p>
+                <p class="course-seats">5 seats are available</p>
+                <button class="btn-book-now" onclick="openLivePopup('da90')">Book Now</button>
+            </div>
+        </div>
+        
+        <div class="course-card live-card" data-class-id="ds90">
+            <div class="card-header-visual">
+                <img src="images/whiteshirtcurlgirl.png" alt="Instructor Dr. S.V Anu" class="instructor-image">
+            </div>
+            <div class="card-body">
+                <h4 class="course-title">Data Science</h4>
+                <p class="instructor-name">Dr. S.V Anu</p>
+                <p class="course-duration">90 days live class</p>
+                <p class="course-price">Just <span class="price-value">₹ 6000</span> only</p>
+                <p class="course-material">Provide material</p>
+                <p class="course-seats">5 seats are available</p>
+                <button class="btn-book-now" onclick="openLivePopup('ds90')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="course-card live-card" data-class-id="ai100">
+            <div class="card-header-visual">
+                <img src="images/whiteshirtgirl.png" alt="Instructor Dr. A.V Prabhu" class="instructor-image">
+            </div>
+            <div class="card-body">
+                <h4 class="course-title">AI 100 days programme</h4>
+                <p class="instructor-name">Dr. A.V Prabhu</p>
+                <p class="course-duration">100 days live class</p>
+                <p class="course-price">Just <span class="price-value">₹ 20000</span> only</p>
+                <p class="course-material">Provide material and video</p>
+                <p class="course-seats">3 seats are available</p>
+                <button class="btn-book-now" onclick="openLivePopup('ai100')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="course-card live-card" data-class-id="ml60">
+            <div class="card-header-visual">
+                <img src="images/blackshirtboy.png" alt="Instructor Dr. B. Arun" class="instructor-image">
+            </div>
+            <div class="card-body">
+                <h4 class="course-title">Machine Learning</h4>
+                <p class="instructor-name">Dr. B. Arun</p>
+                <p class="course-duration">60 days live class</p>
+                <p class="course-price">Just <span class="price-value">₹ 5000</span> only</p>
+                <p class="course-material">Provide material</p>
+                <p class="course-seats">Limited seats are available</p>
+                <button class="btn-book-now" onclick="openLivePopup('ml60')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="course-card live-card" data-class-id="mkt90">
+            <div class="card-header-visual">
+                <img src="images/smileboy.jpg" alt="Instructor Dr. S. Subbu" class="instructor-image">
+            </div>
+            <div class="card-body">
+                <h4 class="course-title">Marketing</h4>
+                <p class="instructor-name">Dr. S. Subbu</p>
+                <p class="course-duration">90 days live class</p>
+                <p class="course-price">Just <span class="price-value">₹ 10000</span> only</p>
+                <p class="course-material">Provide material</p>
+                <p class="course-seats">10 seats are available</p>
+                <button class="btn-book-now" onclick="openLivePopup('mkt90')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="course-card live-card" data-class-id="bia120">
+            <div class="card-header-visual">
+                <img src="images/yellowgirl.png" alt="Instructor Dr. S. Subbu" class="instructor-image">
+            </div>
+            <div class="card-body">
+                <h4 class="course-title">Business Intelligence analyst</h4>
+                <p class="instructor-name">Dr. S. Subbu</p>
+                <p class="course-duration">120 days live class</p>
+                <p class="course-price">Just <span class="price-value">₹ 15000</span> only</p>
+                <p class="course-material">Provide material and video</p>
+                <p class="course-seats">6 seats are available</p>
+                <button class="btn-book-now" onclick="openLivePopup('bia120')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="course-card live-card" data-class-id="it100">
+            <div class="card-header-visual">
+                <img src="images/yellowcurlgirl.png" alt="Instructor Dr. A. Aria" class="instructor-image">
+            </div>
+            <div class="card-body">
+                <h4 class="course-title">Information Technology</h4>
+                <p class="instructor-name">Dr. A. Aria</p>
+                <p class="course-duration">100 days live class</p>
+                <p class="course-price">Just <span class="price-value">₹ 20000</span> only</p>
+                <p class="course-material">Provide material and video</p>
+                <p class="course-seats">3 seats are available</p>
+                <button class="btn-book-now" onclick="openLivePopup('it100')">Book Now</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="popup-overlay" id="liveDetailPopup">
+    <div class="popup-box live-detail-box">
+        <span class="popup-close" onclick="closeLivePopup()">&times;</span>
+        <h2 class="popup-course-title" id="popupTitle"></h2>
+        <div class="popup-content-grid">
+            <div class="popup-image-area">
+                <img id="popupImage" src="" alt="Instructor" class="popup-instructor-image">
+                <p class="popup-instructor-name" id="popupInstructor"></p>
+            </div>
+            <div class="popup-details-area">
+                <p><strong>Duration:</strong> <span id="popupDuration"></span></p>
+                <p><strong>Price:</strong> <span id="popupPrice" class="price-value"></span></p>
+                <p><strong>Material:</strong> <span id="popupMaterial"></span></p>
+                <p><strong>Seats Left:</strong> <span id="popupSeats"></span></p>
+                <p class="popup-description-text"><strong>Description:</strong> This is a placeholder for the full course description and module list, dynamically loaded based on the selected class ID.</p>
+                <button class="btn-primary btn-final-book">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="certificate-training-section blue-bg-block">
+    <div class="certificate-header-wrapper">
+        <h2 class="certificate-main-heading">Professional Certificate Training</h2>
+        <a href="#" class="view-more-link">View More</a>
+    </div>
+
+    <div class="certificate-card-grid">
+        <div class="cert-card" data-cert-id="business">
+            <div class="cert-card-visual">
+                <img src="images/phonewith graph.jpg" alt="Business" class="cert-image">
+            </div>
+            <div class="cert-card-body">
+                <h4 class="cert-title">Businesss</h4>
+                <p class="cert-description">
+                    Developing and selling online courses, lesson plans, and other educational materials. 
+                    Creating interactive and gamified language learning experiences
+                </p>
+                <p class="cert-starts">Starts on 20th July</p>
+                <button class="btn-book-now btn-cert-book">Book Now</button>
+            </div>
+        </div>
+
+        <div class="cert-card" data-cert-id="cs">
+            <div class="cert-card-visual">
+                <img src="images/coding.jpg" alt="Computer Science" class="cert-image">
+            </div>
+            <div class="cert-card-body">
+                <h4 class="cert-title">Computer Science</h4>
+                <p class="cert-description">
+                    Learning to code using various languages (e.g., block-based, Python, JavaScript) is a core component.
+                </p>
+                <p class="cert-starts">Starts on 21th July</p>
+                <button class="btn-book-now btn-cert-book">Book Now</button>
+            </div>
+        </div>
+
+        <div class="cert-card" data-cert-id="ds">
+            <div class="cert-card-visual">
+                <img src="images/datascience.png" alt="Data Science" class="cert-image">
+            </div>
+            <div class="cert-card-body">
+                <h4 class="cert-title">Data Science</h4>
+                <p class="cert-description">
+                    Data science helps create customized learning paths by analyzing student performance, 
+                    learning styles, and preferences.
+                </p>
+                <p class="cert-starts">Starts on 28th July</p>
+                <button class="btn-book-now btn-cert-book">Book Now</button>
+            </div>
+        </div>
+
+        <div class="cert-card" data-cert-id="it">
+            <div class="cert-card-visual">
+                <img src="images/it.jpg" alt="Information Technology" class="cert-image">
+            </div>
+            <div class="cert-card-body">
+                <h4 class="cert-title">Information Technology</h4>
+                <p class="cert-description">
+                    IT education covers core concepts like computer hardware, software, programming, databases, and networking
+                </p>
+                <p class="cert-starts">Starts on 5th August</p>
+                <button class="btn-book-now btn-cert-book">Book Now</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-intent-section green-bg-block">
+    <div class="cta-intent-container">
+        <h3 class="cta-intent-heading">What brings you to webwave today?</h3>
+        <div class="cta-intent-buttons">
+            <button class="btn-intent" data-intent="start-career">Start my carrer</button>
+            <button class="btn-intent" data-intent="change-career">Change my carrer</button>
+            <button class="btn-intent" data-intent="grow-current">Grow in my current role</button>
+            <button class="btn-intent" data-intent="explore-topics">Explore topics outside of work</button>
+        </div>
+    </div>
+</section>
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-col about-col">
+            <h4 class="footer-heading">About</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">About us</a></li>
+                <li><a href="#" class="footer-link">Careers</a></li>
+                <li><a href="#" class="footer-link">Contact us</a></li>
+                <li><a href="#" class="footer-link">Blog</a></li>
+                <li><a href="#" class="footer-link">Investors</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col careers-col">
+            <h4 class="footer-heading">In- Demand careers</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Data Scientist</a></li>
+                <li><a href="#" class="footer-link">Full Stack Web Developer</a></li>
+                <li><a href="#" class="footer-link">Cloud Engineer</a></li>
+                <li><a href="#" class="footer-link">Project Manager</a></li>
+                <li><a href="#" class="footer-link">Game Developer</a></li>
+                <li><a href="#" class="footer-link">See all Career Accelerators</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col subjects-col">
+            <h4 class="footer-heading">Subjects</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">AI</a></li>
+                <li><a href="#" class="footer-link">Cloud computing</a></li>
+                <li><a href="#" class="footer-link">Code foundations</a></li>
+                <li><a href="#" class="footer-link">Computer science</a></li>
+                <li><a href="#" class="footer-link">Cybersecurity</a></li>
+                <li><a href="#" class="footer-link">Data analytics</a></li>
+                <li><a href="#" class="footer-link">Data science</a></li>
+                <li><a href="#" class="footer-link">Data visualization</a></li>
+                <li><a href="#" class="footer-link">Developer tools</a></li>
+                <li><a href="#" class="footer-link">DevOps</a></li>
+                <li><a href="#" class="footer-link">Game development</a></li>
+                <li><a href="#" class="footer-link">IT</a></li>
+                <li><a href="#" class="footer-link">Machine learning</a></li>
+                <li><a href="#" class="footer-link">Math</a></li>
+                <li><a href="#" class="footer-link">Mobile development</a></li>
+                <li><a href="#" class="footer-link">Web design</a></li>
+                <li><a href="#" class="footer-link">Web development</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col discover-col">
+            <h4 class="footer-heading">Discover Webwave</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Get the app</a></li>
+                <li><a href="#" class="footer-link">Teach on webwave</a></li>
+                <li><a href="#" class="footer-link">Plans and Pricing</a></li>
+                <li><a href="#" class="footer-link">Affiliate</a></li>
+                <li><a href="#" class="footer-link">Help and Support</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col legal-col">
+            <h4 class="footer-heading">Legal & Accessibility</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Accessibility statement</a></li>
+                <li><a href="#" class="footer-link">Privacy policy</a></li>
+                <li><a href="#" class="footer-link">Sitemap</a></li>
+                <li><a href="#" class="footer-link">Terms</a></li>
+            </ul>
+        </div>
+    </div>
+    </footer>
+  <script src="JS/scriptfirst.js"> </script>
+  <script src="JS/script.js"></script>
+  <script src="JS/starttrail.js"></script>
+  <script src="JS/script1.js"></script>
+  <script src="JS/live.js"></script>
+
+</body>
+</html>

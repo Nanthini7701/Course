@@ -1,0 +1,1030 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+    }
+
+    /* Navbar */
+    .top-navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 8%;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .nav-logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #0ca36b;
+    }
+/* Search bar styling */
+.search-bar {
+  display: flex;
+  align-items: center;
+  margin-left: 10px; /* space from logo */
+}
+
+.search-bar input {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px 0 0 20px;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-bar button {
+  padding: 6px 12px;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 0 20px 20px 0;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.search-bar button:hover {
+  background-color: #45a049;
+}
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #222;
+      font-weight: 500;
+    }
+ .nav-links .active{
+    color: #3498db;
+ }
+    .nav-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn-login, .btn-signup {
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .btn-login {
+      background: #0ca36b;
+      color: #fff;
+    }
+
+    .btn-signup {
+      background:#0ca36b ;
+      color: #fff;
+    }
+     /* Popup */
+    .popup-overlay {
+      display: none; /* ✅ hidden by default */
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+    }
+
+    .popup-box {
+      background: #fff;
+      border-radius: 12px;
+      max-width: 800px;
+      width: 95%;
+      display: flex;
+      flex-wrap: wrap;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .popup-left {
+      flex: 1;
+      background: #0ca36b;
+      display: flex;
+      clip-path: polygon(50% 0%, 90% 20%, 100% 60%, 75% 100%, 25% 100%, 0% 60%, 10% 20%);
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Circle design inside popup */
+    .popup-left::before,
+    .popup-left::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.3);
+      z-index: 0;
+    }
+
+    .popup-left::before {
+      width: 120px;
+      height: 120px;
+      top: 20px;
+      left: 20px;
+    }
+
+    .popup-left::after {
+      width: 180px;
+      height: 180px;
+      bottom: 30px;
+      right: 30px;
+    }
+
+    .popup-left img {
+      max-width: 80%;
+      height: auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .popup-right {
+      flex: 1;
+      padding: 30px;
+    }
+
+    .popup-right h2 {
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .popup-right input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    .popup-btn {
+      width: 100%;
+      padding: 12px;
+      background: #0ca36b;
+      border: none;
+      color: #fff;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* Social buttons */
+    .social-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .btn-google {
+      background: #db4437;
+      color: #fff;
+      border: none;
+      padding: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .btn-facebook {
+      background: #4267B2;
+      color: #fff;
+      border: none;
+      padding: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .btn-apple {
+      background: #000;
+      color: #fff;
+      border: none;
+      padding: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .popup-close {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      font-size: 20px;
+      cursor: pointer;
+      color: #fff;
+      background: #222;
+      border-radius: 50%;
+      padding: 5px 10px;
+      z-index: 10;
+    }
+
+    .course-section {
+    padding: 40px 0;
+    background-color: var(--color-text-light);
+}
+/* ========================================================================= */
+/* 8. About Section (about 1.jpg) */
+/* ========================================================================= */
+
+.about-intro-section {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* --- Green Header Block (Top Section) --- */
+.green-bg-block {
+    background-color: var(--color-primary-green);
+    color: var(--color-text-light);
+    position: relative;
+    padding: 60px 5% 0; /* Padding at the bottom is controlled by the image/CTA */
+}
+
+.header-content-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 150px; /* Space for the image to float down */
+}
+
+.intro-main-heading {
+    font-size: 2.5rem;
+    font-weight: 600;
+    max-width: 50%;
+    z-index: 2;
+}
+
+.intro-image-container {
+    position: absolute;
+    right: 5%;
+    top: 50px;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* --- UPDATED CSS: Exact Shape Fix --- */
+.hexagonal-shape {
+ position: absolute;
+ width: 100%;
+ height: 100%;
+ background-color: #4267B2; /* Use your desired blue color, or var(--color-primary-blue) */
+ z-index: 1;
+ clip-path: polygon(0% 15%, 50% 0%, 100% 15%, 100% 85%, 75% 100%, 25% 100%, 0% 85%);
+ /* --- NEW/UPDATED: Rotate 45 degrees and slightly scale down to ensure no clipping issues --- */
+  transform: scale(0.9) rotate(45deg); /* Adjusted scale slightly to prevent edge clipping after rotation */
+}
+
+.intro-image {
+    /* Keep the image within the shape boundaries */
+    width: 90%; 
+    height: 90%;
+   margin-bottom: 70px;
+    object-fit: cover;
+    position: relative;
+    z-index: 2;
+    transform: translateY(15%); 
+  
+}
+/* Call-to-Action Bar */
+.cta-news-bar {
+    background-color: black;
+    color: var(--color-text-light);
+    text-align: center;
+    padding: 20px 0;
+    width: 60%;
+    max-width: 600px;
+    margin: 0 auto;
+    transform: translateY(50%); /* Pull it half-way down */
+    position: relative;
+    z-index: 10;
+}
+
+.cta-news-link {
+    color: var(--color-text-light);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    display: block;
+}
+
+/* --- Middle Text Block --- */
+.intro-text-block {
+    text-align: center;
+    padding: 80px 5% 60px; /* Top padding accounts for the CTA bar overlap */
+    background-color: var(--color-bg-light);
+}
+
+.intro-text-heading {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.intro-paragraph {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* --- Bottom Success Story Block (Video Block) --- */
+.success-story-block {
+    background-color: var(--color-primary-blue);
+    color: var(--color-text-light);
+    padding: 60px 5%;
+}
+
+.story-content-wrapper {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+    gap: 40px;
+    align-items: center;
+}
+
+
+
+
+.story-video-placeholder {
+    /* Set a specific aspect ratio for the placeholder itself */
+     display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: relative;
+  background-color: #4267B2;
+    height: 500px;
+    overflow: hidden;
+    /* Ensure the shadow and border-radius work on the container */
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    flex: 1;
+    
+}
+
+/* Container to hold the iframe and enforce 16:9 ratio */
+.video-responsive-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.story-youtube-video {
+    /* Make the iframe fill the container */
+    width: 100%;
+    height: 500px;
+    border: none;
+}
+
+/* Hide the old play icon since the video controls handle it */
+.video-play-icon {
+    display: none;
+}
+
+.story-text {
+   margin-left: 60%;
+    max-width: 50%;
+}
+
+.story-heading {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.story-paragraph {
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+/* ========================================================================= */
+/* 9. Impact Statistics Section (about 2.jpg) */
+/* ========================================================================= */
+
+.impact-stats-section {
+    /* Reusing the green-bg-block class from the previous section for background and color */
+    background-color: #45a049;
+    margin: 30px;
+    margin-left: 100px;
+    margin-right: 100px;
+    padding: 60px 5% 40px; 
+    text-align: center;
+}
+
+.stats-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.stats-header {
+    margin-bottom: 50px;
+}
+
+.stats-heading {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: var(--color-text-light); /* Assuming the text is white/light on the green background */
+}
+
+.stats-subtext {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--color-text-light);
+}
+
+.stats-grid {
+    display: grid;
+    /* Create the three main columns for the top row */
+    grid-template-columns: repeat(3, 1fr);
+    /* Set up three rows: Top (3 stats), Middle (2 stats), Bottom (1 stat) */
+    grid-template-rows: auto auto auto; 
+    gap: 20px;
+    align-items: center;
+    justify-items: center;
+}
+
+.stat-item {
+    padding: 20px 0;
+    color: var(--color-text-light);
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 0 0 5px 0;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Specific Grid Placement for the 2nd and 3rd Row to match the image */
+.course-enrollments {
+    /* Start at column 1, span 1 column, but push it to the middle */
+    grid-column: 1 / span 1; 
+    justify-self: end;
+    margin-right: 40px; /* Fine-tune spacing */
+}
+
+.enterprise-customers {
+    /* Start at column 3, span 1 column, but push it to the middle */
+    grid-column: 3 / span 1; 
+    justify-self: start;
+    margin-left: 40px; /* Fine-tune spacing */
+}
+
+.languages {
+    /* Center the Languages stat across all three columns in the third row */
+    grid-column: 1 / -1; 
+}
+
+
+/* --- Text Below the Green Block --- */
+.bottom-mission-text {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 5%;
+    text-align: center;
+}
+
+.bottom-mission-text p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #333;
+}
+/* ========================================================================= */
+/* 10. Our Story Section (about 3.jpg) */
+/* ========================================================================= */
+
+.our-story-section {
+    /* Reusing the green-bg-block class for background and color */
+    background-color: var(--color-primary-green);
+    color: var(--color-text-light);
+    padding: 80px 5%;
+}
+
+.story-content-wrapper {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+/* --- Left Column: Text --- */
+.story-text-column {
+    flex: 1; /* Takes up approximately half the space */
+    max-width: 55%;
+}
+
+.story-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.story-paragraph {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.story-paragraph.bottom-text {
+    font-weight: 600; /* Slightly bolder for the summary text */
+    margin-top: 30px;
+}
+
+/* --- Right Column: Visuals --- */
+.story-visual-column {
+    flex: 1; 
+    max-width: 45%;
+    display: flex; /* Helps center the grid structure */
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.image-grid {
+    display: grid;
+    /* Create a grid with 2 columns and 2 rows */
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 15px; /* Spacing between image blocks */
+    width: 100%;
+    max-width: 500px; /* Limit overall size of the image collage */
+    position: relative;
+}
+
+.image-item {
+    background-color: white; /* Simulate the white border/background */
+    padding: 5px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.story-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Positioning the images in the grid */
+.top-left-image {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    /* Custom height adjustment to match visual proportions */
+    height: 180px; 
+}
+.top-right-image {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    /* Custom height adjustment to match visual proportions */
+    height: 180px; 
+}
+
+.bottom-left-image {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    height: 220px;
+}
+
+.bottom-right-image {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    height: 180px;
+}
+
+/* The space for the missing top-left image is intentionally left blank by the grid setup */
+
+/* --- Certified Badge Styling --- */
+.certified-badge-container {
+    position: absolute;
+    /* Position the center of the badge roughly between the four quadrants */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 150px;
+    height: 150px;
+    z-index: 10;
+}
+
+.certified-badge {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-primary-blue);
+    border-radius: 50%;
+    color: var(--color-text-light);
+    font-weight: bold;
+    font-size: 1.1rem;
+    /* Add a subtle visual offset to match the image */
+    transform: translate(10%, -10%);
+    box-shadow: 0 0 0 10px var(--color-primary-green); /* Green outer ring */
+}
+
+/* ========================================================================= */
+/* 7. Footer Section (footer section.jpg) */
+/* ========================================================================= */
+:root {
+    --color-primary-green: #28a745; /* Main green color */
+    --color-dark-green: #2e8b57; /* Slightly darker green for the shape */
+    --color-text-dark: #333;
+    --color-text-light: #fff;
+    --color-border-grey: #ddd;
+    --color-bg-light: #f8f9fa;
+}
+.site-footer {
+    background-color: var(--color-primary-green); /* Use the green from the testimonials header */
+    color: var(--color-text-light);
+    padding: 50px 5%;
+    margin-top: 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+.footer-col {
+    /* Base flex property for desktop. Adjusts for the long 'Subjects' column */
+    flex: 1;
+    min-width: 150px; 
+}
+
+.subjects-col {
+    flex: 1.5; /* Give the longest column more space */
+}
+
+.footer-heading {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: var(--color-text-light);
+    /* Letter spacing from image */
+    letter-spacing: 0.5px; 
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-link {
+    color: var(--color-text-light);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: text-decoration 0.2s;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+}
+/* --- Responsiveness --- */
+@media (max-width: 992px) {
+    .learner-benefits-card {
+        padding: 30px;
+    }
+    .benefits-text {
+        font-size: 1.3rem;
+    }
+    .green-background-shape {
+        width: 350px;
+        height: 350px;
+        right: -80px;
+        bottom: -80px;
+    }
+     .plans-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .plan-card {
+        max-width: 450px;
+        width: 90%;
+    }
+    .testimonials-container {
+        justify-content: flex-start;
+        padding: 0 5% 40px;
+    }
+    .testimonial-card {
+        min-width: 280px;
+    }
+     .footer-container {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+    
+    .footer-col {
+        /* On tablet, make columns take up half the width for a 2-column layout */
+        flex-basis: calc(50% - 20px);
+        min-width: unset;
+    }
+    
+    .subjects-col {
+        /* Keep subjects wider if possible, or let it fall naturally */
+        flex-basis: calc(50% - 20px); 
+    }
+    
+    /* Ensure Legal & Accessibility and Discover Webwave stay together if space allows */
+    .legal-col, .discover-col {
+        /* If they wrap to the next line, they should take full width */
+        flex-basis: calc(50% - 20px);
+    }
+     .intro-main-heading {
+        font-size: 2rem;
+        max-width: 60%;
+    }
+    .intro-image-container {
+        width: 300px;
+        height: 300px;
+        right: 2%;
+    }
+    .cta-news-bar {
+        width: 80%;
+    }
+    .story-content-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+    .story-video-placeholder {
+        max-width: 100%;
+    }
+    .story-text {
+        max-width: 100%;
+    }
+    .stats-grid {
+        /* Switch to a 2-column layout for a more compact design */
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 10px;
+    }
+
+    /* Reset specific placements for the new grid layout */
+    .course-enrollments, 
+    .enterprise-customers,
+    .languages {
+        grid-column: auto / auto; /* Let them flow naturally */
+        justify-self: center; /* Center all items */
+        margin: 0;
+    }
+    
+    /* Ensure the languages item still spans the width for centering */
+    .languages {
+        grid-column: 1 / -1; /* Span across both columns */
+    }
+     .story-content-wrapper {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .story-text-column,
+    .story-visual-column {
+        max-width: 100%;
+    }
+    
+    .story-text-column {
+        order: 2; /* Move text below the visual */
+    }
+    
+    .story-visual-column {
+        order: 1; /* Move visual to the top */
+    }
+    
+    .image-grid {
+        /* Make the grid slightly smaller on tablet */
+        max-width: 400px;
+    }
+}
+    @media (max-width: 768px) {
+      .popup-box {
+        flex-direction: column;
+      }
+
+      .popup-left {
+        display: none;
+      }
+        .search-title {
+        font-size: 1.6rem;
+    }
+    .search-bar-container {
+        max-width: 90%;
+    }
+    .search-input {
+        padding: 12px 15px 12px 45px;
+        font-size: 0.95rem;
+    }
+    .search-icon {
+        left: 15px;
+        font-size: 1rem;
+    }
+    .filter-tags {
+        gap: 8px;
+        padding: 0 5%;
+    }
+    .tag {
+        font-size: 0.85rem;
+        padding: 7px 15px;
+    }
+
+    .learner-benefits-card {
+        flex-direction: column; /* Stack content and image vertically */
+        text-align: center;
+        padding: 30px 20px;
+        gap: 20px;
+    }
+    .benefits-content {
+        max-width: 100%;
+        order: 2; /* Content after image on small screens */
+    }
+    .benefits-text {
+        font-size: 1.2rem;
+    }
+    .benefits-image-container {
+        order: 1; /* Image first on small screens */
+        max-width: 100%;
+        height: 200px; /* Fixed height for image container */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .benefits-image {
+        max-height: 100%;
+        width: auto;
+    }
+    .green-background-shape {
+        /* Adjust shape for mobile */
+        width: 250px;
+        height: 250px;
+        right: -50px;
+        bottom: -50px;
+        transform: scaleX(0.8) rotate(10deg); /* Less aggressive rotation */
+    }
+    .section-heading {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+    .plan-card {
+        padding: 20px;
+    }
+    .plan-price {
+        font-size: 1.8rem;
+    }
+    .testimonials-header {
+        padding: 20px 5%;
+    }
+    .testimonials-header .section-heading {
+        font-size: 1.5rem;
+    }
+     .site-footer {
+        padding: 40px 5%;
+    }
+    
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .footer-col {
+        /* Each column takes the full width on mobile */
+        flex-basis: 100%;
+        min-width: unset;
+    }
+    
+    .footer-heading {
+        margin-bottom: 15px;
+        font-size: 1.2rem;
+    }
+    .green-bg-block {
+        padding: 40px 5% 0;
+    }
+    .header-content-wrapper {
+        flex-direction: column;
+        padding-bottom: 40px;
+    }
+    .intro-main-heading {
+        font-size: 1.8rem;
+        max-width: 100%;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .intro-image-container {
+        position: static;
+        width: 250px;
+        height: 250px;
+        transform: none;
+    }
+    .intro-image {
+        width: 100%;
+        height: 100%;
+        transform: none;
+    }
+    .cta-news-bar {
+        width: 90%;
+        padding: 15px 0;
+        transform: translateY(30%);
+    }
+    .story-heading {
+        font-size: 1.6rem;
+    }
+    .story-paragraph {
+        font-size: 1rem;
+    }
+     .impact-stats-section {
+        padding: 40px 5% 30px;
+    }
+    
+    .stats-heading {
+        font-size: 1.6rem;
+    }
+    
+    .stats-grid {
+        /* Switch to a single-column stack */
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    .stat-label {
+        font-size: 0.85rem;
+    }
+     .our-story-section {
+        padding: 40px 5%;
+    }
+    
+    .story-title {
+        font-size: 1.8rem;
+    }
+    
+    .story-paragraph {
+        font-size: 0.95rem;
+    }
+
+    .image-grid {
+        /* Shrink grid for small screens */
+        max-width: 300px;
+        gap: 10px;
+    }
+
+    .certified-badge-container {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .certified-badge {
+        font-size: 1rem;
+    }
+    }
+    @media (max-width: 480px) {
+    .search-title {
+        font-size: 1.4rem;
+    }
+    .benefits-text {
+        font-size: 1rem;
+    }
+    .green-background-shape {
+        width: 200px;
+        height: 200px;
+        right: -40px;
+        bottom: -40px;
+    }
+}

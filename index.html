@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webwave</title>
+  <link rel="stylesheet" href="CSS/style.css"> 
+  
+</head>
+<body>
+
+  
+  <!-- Navbar -->
+  <div class="top-navbar">
+    <div class="nav-logo">Webwave</div>
+    <!-- 🔍 Search Bar -->
+  <div class="search-bar">
+    <input type="text" placeholder="Search...">
+    <button type="button">Search</button>
+  </div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="Course.html">Courses</a>
+      <a href="Live.html">Live Learning</a>
+      <a href="Plans.html">Plans</a>
+      <a href="About.html">About</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn-login" onclick="openPopup('login')">Log In</button>
+      <button class="btn-signup" onclick="openPopup('signup')">Sign Up</button>
+    </div>
+  </div>
+
+  <!-- Hero -->
+ <section class="career-goals-banner blue-bg-block">
+    <div class="banner-content-wrapper">
+        <h1 class="banner-heading">Achieve your career goals <br>with Webwave</h1>
+        <p class="banner-subtext">
+            Subscribe to build job-ready skills from world-class institutions.<br>
+            ₹4,975/month, cancel anytime
+        </p>
+        <button class="btn-primary btn-free-trial green-bg-block">Start 7 day free trail</button>
+    </div>
+    <div class="banner-graphic-shape">
+        <img src="images/whiteshirtgirl.png"/>
+    </div>
+</section>
+
+  <!-- Login Popup -->
+  <div class="popup-overlay" id="loginPopup">
+    <div class="popup-box">
+      <span class="popup-close" onclick="closePopup('login')">&times;</span>
+      <div class="popup-left">
+        <img src="images/loginleft.png" alt="Login Illustration">
+      </div>
+      <div class="popup-right">
+        <h2>Log in to continue your learning journey</h2>
+        <input type="email" placeholder="Enter email">
+        <button class="popup-btn">Continue with Mail</button>
+        <p style="text-align:center; margin:15px 0;">Other Login Options</p>
+        <div class="social-buttons">
+          <button class="btn-google">Continue with Google</button>
+          <button class="btn-facebook">Continue with Facebook</button>
+          <button class="btn-apple">Continue with Apple</button>
+        </div>
+        <p style="text-align:center; margin-top:10px;">Don't have an account? 
+          <a href="#" onclick="switchPopup()">Sign Up</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Signup Popup -->
+  <div class="popup-overlay" id="signupPopup">
+    <div class="popup-box">
+      <span class="popup-close" onclick="closePopup('signup')">&times;</span>
+      <div class="popup-left">
+        <img src="images/loginleft.png" alt="Signup Illustration">
+      </div>
+      <div class="popup-right">
+        <h2>Sign in to continue your learning journey</h2>
+        <input type="text" placeholder="Enter First Name">
+        <input type="text" placeholder="Enter Last Name">
+        <input type="email" placeholder="Enter Email">
+        <button class="popup-btn">Sign In</button>
+        <p style="text-align:center; margin-top:10px;">Already have an account? 
+          <a href="#" onclick="switchPopup()">Log In</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!--=======Section2========-->
+  <section class="course-section">
+    <div class="section-header">
+        <h2 class="section-title">Ready to reimagine your career?</h2>
+        <p class="section-subtitle">Get the skills and real-world experience employers want with Career Accelerators</p>
+    </div>
+
+    <div class="course-carousel accelerator-carousel" id="autoScrollCarousel">
+        
+        <div class="course-card accelerator-card">
+            <div class="card-image-container">
+                <img src="images/datascience.png" alt="Data Scientist Instructor" class="card-image">
+            </div>
+            <h3 class="card-title">Data Scientist</h3>
+            <div class="card-meta">
+                <span class="meta-rating"><span class="star-icon">⭐</span> 4.7</span>
+                <span class="meta-stat">468k rating</span>
+                <span class="meta-stat">30.5 total hours</span>
+            </div>
+        </div>
+
+
+        <div class="course-card accelerator-card">
+            <div class="card-image-container">
+                <img src="images/laptopgraph.jpg" alt="Chat GPT Instructor" class="card-image">
+            </div>
+            <h3 class="card-title">Chat GPT</h3>
+            <div class="card-meta">
+                <span class="meta-rating"><span class="star-icon">⭐</span> 4.7</span>
+                <span class="meta-stat">468k rating</span>
+                <span class="meta-stat">30.5 total hours</span>
+            </div>
+        </div>
+
+        <div class="course-card accelerator-card">
+            <div class="card-image-container">
+                <img src="images/full-stack1200.png" alt="Full Stack Developer Instructor" class="card-image">
+            </div>
+            <h3 class="card-title">Full Stack Developer</h3>
+            <div class="card-meta">
+                <span class="meta-rating"><span class="star-icon">⭐</span> 4.7</span>
+                <span class="meta-stat">468k rating</span>
+                <span class="meta-stat">30.5 total hours</span>
+            </div>
+        </div>
+
+         <div class="course-card accelerator-card">
+            <div class="card-image-container">
+                <img src="images/pythonlogo.jpg" alt="Full Stack Developer Instructor" class="card-image">
+            </div>
+            <h3 class="card-title">Python</h3>
+            <div class="card-meta">
+                <span class="meta-rating"><span class="star-icon">⭐</span> 4.7</span>
+                <span class="meta-stat">468k rating</span>
+                <span class="meta-stat">30.5 total hours</span>
+            </div>
+        </div>
+
+         <div class="course-card accelerator-card">
+            <div class="card-image-container">
+                <img src="images/ai.jpg" alt="Full Stack Developer Instructor" class="card-image">
+            </div>
+            <h3 class="card-title">AI</h3>
+            <div class="card-meta">
+                <span class="meta-rating"><span class="star-icon">⭐</span> 4.7</span>
+                <span class="meta-stat">468k rating</span>
+                <span class="meta-stat">30.5 total hours</span>
+            </div>
+        </div>
+
+         <div class="course-card accelerator-card">
+            <div class="card-image-container">
+                <img src="images/dataanaltics.jpg" alt="Full Stack Developer Instructor" class="card-image">
+            </div>
+            <h3 class="card-title">Data Analytics</h3>
+            <div class="card-meta">
+                <span class="meta-rating"><span class="star-icon">⭐</span> 4.7</span>
+                <span class="meta-stat">468k rating</span>
+                <span class="meta-stat">30.5 total hours</span>
+            </div>
+        </div>
+
+
+        
+        <div class="course-card accelerator-card">
+            <div class="card-image-container">
+                <img src="images/phonewith graph.jpg" alt="Digital Marketing Instructor" class="card-image">
+            </div>
+            <h3 class="card-title">Digital Marketing</h3>
+            <div class="card-meta">
+                <span class="meta-rating"><span class="star-icon">⭐</span> 4.7</span>
+                <span class="meta-stat">400k rating</span>
+                <span class="meta-stat">25 total hours</span>
+            </div>
+        </div>
+        </div>
+
+    <h2 class="section-mid-title">Learners are viewing</h2>
+
+    <div class="course-carousel bootcamp-carousel manual-scroll" id="manualScrollCarousel">
+        
+        <div class="course-card bootcamp-card">
+            <div class="bootcamp-content">
+                <div class="card-image-container">
+                    <img src="images/whitepython.jpg" alt="Python logo" class="card-image-icon">
+                </div>
+                <h3 class="card-title">100 days of code: The complete python bro bootcamp</h3>
+                <p class="card-instructor">Dr. Anjel, Developer and lead instructor</p>
+                <div class="card-rating-price">
+                    <div class="rating-stars">
+                        <span class="star-icon">⭐</span> 4.7 <span class="rating-count">(378,181)</span>
+                    </div>
+                    <div class="card-price">
+                        <del class="old-price">₹539</del> ₹3,219
+                    </div>
+                </div>
+            </div>
+            <button class="bestseller-btn">Best seller</button>
+        </div>
+        
+         <div class="course-card bootcamp-card">
+            <div class="bootcamp-content">
+                <div class="card-image-container">
+                    <img src="images/full-stack1200.png" alt="Full Stack icon" class="card-image-icon">
+                </div>
+                <h3 class="card-title">Complete Full stact web development bootcamp</h3>
+                <p class="card-instructor">Dr. Anjel, Developer and lead instructor</p>
+                <div class="card-rating-price">
+                    <div class="rating-stars">
+                        <span class="star-icon">⭐</span> 4.7 <span class="rating-count">(378,181)</span>
+                    </div>
+                    <div class="card-price">
+                        <del class="old-price">₹519</del> ₹3,109
+                    </div>
+                </div>
+            </div>
+            <button class="bestseller-btn">Best seller</button>
+        </div>
+
+        <div class="course-card bootcamp-card">
+            <div class="bootcamp-content">
+                <div class="card-image-container">
+                    <img src="images/laptopgraph.jpg" alt="Data Analytics visual" class="card-image-icon bootcamp-image">
+                </div>
+                <h3 class="card-title">60 Days data analytics - Full courses bootcamp</h3>
+                <p class="card-instructor">Dr. Anjel, Developer and lead instructor</p>
+                <div class="card-rating-price">
+                    <div class="rating-stars">
+                        <span class="star-icon">⭐</span> 4.7 <span class="rating-count">(378,181)</span>
+                    </div>
+                    <div class="card-price">
+                        <del class="old-price">₹450</del> ₹2,120
+                    </div>
+                </div>
+                
+            </div>
+            <button class="bestseller-btn">Best seller</button>
+        </div>
+        
+        <div class="course-card bootcamp-card">
+            <div class="bootcamp-content">
+                <div class="card-image-container">
+                    <img src="images/business intelligence.jpg" alt="Business visual" class="card-image-icon bootcamp-image">
+                </div>
+                <h3 class="card-title">Business $\rightarrow$ for develop...</h3>
+                <p class="card-instructor">Dr. Anjel, Developer and lead instructor</p>
+                <div class="card-rating-price">
+                    <div class="rating-stars">
+                        <span class="star-icon">⭐</span> 4.7 <span class="rating-count">(378,181)</span>
+                    </div>
+                    <div class="card-price">
+                        <del class="old-price">₹2000</del> ₹4,500
+                    </div>
+                </div>
+            </div>
+            <button class="bestseller-btn">Best seller</button>
+        </div>
+
+        </div>
+
+</section>
+
+<!---============Section3=============-->
+
+<section class="search-and-benefits-section">
+    <h2 class="search-title">Search 10,000+ learning programs</h2>
+    
+    <div class="search-bar-container">
+        <input type="text" class="search-input" placeholder="e.g machine learning">
+        <span class="search-icon">🔍</span>
+    </div>
+
+    <div class="filter-tags">
+        <span class="tag popular-tag">Popular</span>
+        <span class="tag active-tag">Artificial Intelligence</span>
+        <span class="tag">Business</span>
+        <span class="tag">Data science</span>
+        <span class="tag">Health</span>
+    </div>
+
+    <div class="learner-benefits-card">
+        <div class="benefits-content">
+            <p class="benefits-text">
+                <span class="highlight-percentage">77%</span> of learners report career benefits, like landing a new job, 
+                earning a promotion, gaining applicable skills, and more.<sup class="footnote-ref">1</sup>
+            </p>
+        </div>
+        <div class="banner-graphic-shape">
+            <img src="images/whiteshirtcurlgirl.png" alt="Smiling woman" class="benefits-image">
+            
+        </div>
+    </div>
+</section>
+
+<section class="plans-and-testimonials-section">
+    
+    <h2 class="section-heading plans-title">Plans for you or your team</h2>
+
+    <div class="plans-container">
+        <div class="plan-card single-program-card">
+            <h3 class="plan-header">Single learning program</h3>
+            <p class="plan-subtitle">Learn a single topic or skill and earn a credential</p>
+            <div class="plan-price-block">
+                <span class="plan-price">₹4,299 - ₹6,399</span>
+                <span class="plan-duration">/ month</span>
+            </div>
+            <p class="plan-purchase-info">Visit an individual course or Specialization page to purchase.</p>
+            <hr>
+            <ul class="plan-features">
+                <li class="feature-item">
+                    <span class="check-icon">✓</span> Access all courses within the learning program
+                </li>
+                <hr><br>
+                <li class="feature-item">
+                    <span class="check-icon">✓</span> Earn a certificate upon completion after your trial ends
+                </li><hr>
+            </ul>
+        </div>
+
+        <div class="plan-card monthly-plus-card highlighted-plan">
+            <h3 class="plan-header">Coursera Plus Monthly</h3>
+            <p class="plan-subtitle">Complete multiple courses and earn credentials in the short term</p>
+            <div class="plan-price-block">
+                <span class="plan-price">₹6,259</span>
+                <span class="plan-duration">/ month</span>
+            </div>
+            <button class="btn btn-primary start-trail-btn" id="startTrailBtn">Start 7 day - Free trail</button>
+            <p class="plan-cancellation-info">Cancel anytime</p>
+            <hr>
+            <ul class="plan-features">
+                <li class="feature-item">
+                    <span class="check-icon">✓</span> Access 10,000+ courses and Specializations from 170+ leading companies and universities
+                </li>
+                <hr><br>
+                <li class="feature-item">
+                    <span class="check-icon">✓</span> Learn job-relevant skills and tools with 1,000+ applied projects and hands-on labs from industry experts
+                </li>
+                <hr><br>
+                <li class="feature-item">
+                    <span class="check-icon">✓</span> Choose from more than 15 Professional Certificate programs from industry leaders like Google, Facebook, and more
+                </li><hr>
+            </ul>
+        </div>
+
+        <div class="plan-card annual-plus-card">
+            <h3 class="plan-header">Coursera Plus Annual</h3>
+            <p class="plan-subtitle">Combine flexibility and savings with long-term learning goals</p>
+            <div class="plan-price-block">
+                <span class="plan-price">₹36,599</span>
+                <span class="plan-duration">/ year</span>
+            </div>
+            <button class="btn btn-secondary try-annual-btn">Try Annual</button>
+            <p class="plan-guarantee-info">14-day money-back guarantee</p> <hr><br>
+            <p class="plan-details-intro">Everything included in the monthly plan, plus:</p>
+           
+            <ul class="plan-features">
+                <li class="feature-item">
+                    <span class="check-icon">✓</span> Save when you pay up front for the year
+                </li><hr><br>
+                <li class="feature-item">
+                    <span class="check-icon">✓</span> Enjoy maximum flexibility to achieve work/life balance and learn at your own pace
+                </li><hr>
+            </ul>
+        </div>
+    </div>
+    </section>
+<section class="planss">
+    <div class="testimonials-header">
+        <h2 class="section-heading">See what others are achieving through learning</h2>
+    </div>
+
+    <div class="testimonials-container">
+        <div class="testimonial-card">
+            <div class="reviewer-header">
+                <div class="reviewer-initials-ds">DS</div>
+                <span class="reviewer-name">Diksha</span>
+            </div>
+            <p class="reviewer-quote">
+                Because of this course I was able to clear my two interviews... 
+                Thanks for making such wonderful content.
+            </p>
+            <a href="#" class="view-course-link">View this Java course ></a>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="reviewer-header">
+                <div class="reviewer-initials-s">S</div>
+                <span class="reviewer-name">Sneka</span>
+            </div>
+            <p class="reviewer-quote">
+                I would highly recommend this Web Development Bootcamp to anyone 
+                interested in pursuing a career in web development or looking to 
+                enhance their skills in this field.
+            </p>
+            <a href="#" class="view-course-link">View this web development ></a>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="reviewer-header">
+                <div class="reviewer-initials-ak">AK</div>
+                <span class="reviewer-name">Arunkumar</span>
+            </div>
+            <p class="reviewer-quote">
+                Today, I am a software developer, and I credit a significant part of 
+                my success to the solid foundation laid by this course.
+            </p>
+            <a href="#" class="view-course-link">View this Java course ></a>
+        </div>
+        
+        <div class="testimonial-card">
+            <div class="reviewer-header">
+                <div class="reviewer-initials-suriya">S</div>
+                <span class="reviewer-name">Suriya</span>
+            </div>
+            <p class="reviewer-quote">
+                This has helped me so much in my career... I joined as a frontend 
+                engineer and eventually transitioned to full stack engineer with the help of this course.
+            </p>
+            <a href="#" class="view-course-link">View this full stack deve... ></a>
+        </div>
+
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-col about-col">
+            <h4 class="footer-heading">About</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">About us</a></li>
+                <li><a href="#" class="footer-link">Careers</a></li>
+                <li><a href="#" class="footer-link">Contact us</a></li>
+                <li><a href="#" class="footer-link">Blog</a></li>
+                <li><a href="#" class="footer-link">Investors</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col careers-col">
+            <h4 class="footer-heading">In- Demand careers</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Data Scientist</a></li>
+                <li><a href="#" class="footer-link">Full Stack Web Developer</a></li>
+                <li><a href="#" class="footer-link">Cloud Engineer</a></li>
+                <li><a href="#" class="footer-link">Project Manager</a></li>
+                <li><a href="#" class="footer-link">Game Developer</a></li>
+                <li><a href="#" class="footer-link">See all Career Accelerators</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col subjects-col">
+            <h4 class="footer-heading">Subjects</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">AI</a></li>
+                <li><a href="#" class="footer-link">Cloud computing</a></li>
+                <li><a href="#" class="footer-link">Code foundations</a></li>
+                <li><a href="#" class="footer-link">Computer science</a></li>
+                <li><a href="#" class="footer-link">Cybersecurity</a></li>
+                <li><a href="#" class="footer-link">Data analytics</a></li>
+                <li><a href="#" class="footer-link">Data science</a></li>
+                <li><a href="#" class="footer-link">Data visualization</a></li>
+                <li><a href="#" class="footer-link">Developer tools</a></li>
+                <li><a href="#" class="footer-link">DevOps</a></li>
+                <li><a href="#" class="footer-link">Game development</a></li>
+                <li><a href="#" class="footer-link">IT</a></li>
+                <li><a href="#" class="footer-link">Machine learning</a></li>
+                <li><a href="#" class="footer-link">Math</a></li>
+                <li><a href="#" class="footer-link">Mobile development</a></li>
+                <li><a href="#" class="footer-link">Web design</a></li>
+                <li><a href="#" class="footer-link">Web development</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col discover-col">
+            <h4 class="footer-heading">Discover Webwave</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Get the app</a></li>
+                <li><a href="#" class="footer-link">Teach on webwave</a></li>
+                <li><a href="#" class="footer-link">Plans and Pricing</a></li>
+                <li><a href="#" class="footer-link">Affiliate</a></li>
+                <li><a href="#" class="footer-link">Help and Support</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col legal-col">
+            <h4 class="footer-heading">Legal & Accessibility</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Accessibility statement</a></li>
+                <li><a href="#" class="footer-link">Privacy policy</a></li>
+                <li><a href="#" class="footer-link">Sitemap</a></li>
+                <li><a href="#" class="footer-link">Terms</a></li>
+            </ul>
+        </div>
+    </div>
+    </footer>
+  <script src="JS/scriptfirst.js"> </script>
+  <script src="JS/script.js"></script>
+  <script src="JS/starttrail.js"></script>
+  <script src="JS/script1.js"></script>
+
+</body>
+</html>

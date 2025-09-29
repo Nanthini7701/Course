@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webwave</title>
+  <link rel="stylesheet" href="CSS/course.css"> 
+  
+</head>
+<body>
+
+  
+  <!-- Navbar -->
+  <div class="top-navbar">
+    <div class="nav-logo">Webwave</div>
+    <!-- 🔍 Search Bar -->
+  <div class="search-bar">
+    <input type="text" placeholder="Search...">
+    <button type="button">Search</button>
+  </div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="Course.html">Courses</a>
+      <a href="Live.html">Live Learning</a>
+      <a href="Plans.html">Plans</a>
+      <a href="About.html">About</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn-login" onclick="openPopup('login')">Log In</button>
+      <button class="btn-signup" onclick="openPopup('signup')">Sign Up</button>
+    </div>
+  </div>
+
+ 
+
+  <!-- Login Popup -->
+  <div class="popup-overlay" id="loginPopup">
+    <div class="popup-box">
+      <span class="popup-close" onclick="closePopup('login')">&times;</span>
+      <div class="popup-left">
+        <img src="images/loginleft.png" alt="Login Illustration">
+      </div>
+      <div class="popup-right">
+        <h2>Log in to continue your learning journey</h2>
+        <input type="email" placeholder="Enter email">
+        <button class="popup-btn">Continue with Mail</button>
+        <p style="text-align:center; margin:15px 0;">Other Login Options</p>
+        <div class="social-buttons">
+          <button class="btn-google">Continue with Google</button>
+          <button class="btn-facebook">Continue with Facebook</button>
+          <button class="btn-apple">Continue with Apple</button>
+        </div>
+        <p style="text-align:center; margin-top:10px;">Don't have an account? 
+          <a href="#" onclick="switchPopup()">Sign Up</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Signup Popup -->
+  <div class="popup-overlay" id="signupPopup">
+    <div class="popup-box">
+      <span class="popup-close" onclick="closePopup('signup')">&times;</span>
+      <div class="popup-left">
+        <img src="images/loginleft.png" alt="Signup Illustration">
+      </div>
+      <div class="popup-right">
+        <h2>Sign in to continue your learning journey</h2>
+        <input type="text" placeholder="Enter First Name">
+        <input type="text" placeholder="Enter Last Name">
+        <input type="email" placeholder="Enter Email">
+        <button class="popup-btn">Sign In</button>
+        <p style="text-align:center; margin-top:10px;">Already have an account? 
+          <a href="#" onclick="switchPopup()">Log In</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <section class="explore-roles-section">
+    <div class="container">
+        <h2 class="section-heading explore-title">Explore roles</h2>
+        <p class="section-subtitle explore-subtitle">
+            Advance in your career with recognized credentials across levels. Choose from 60 roles.
+        </p>
+
+        <div class="role-filters-bar">
+            <div class="level-dropdown-container1">
+                <button class="btn-filter btn-level-dropdown blue-bg-block" onclick="toggleDropdown()">
+                    <span class="dropdown-selected-text" id="selectedLevel">Beginner</span>
+                    <span class="dropdown-icon">▼</span>
+                </button>
+                <div class="level-dropdown-menu1" id="levelDropdownMenu">
+                    <a href="#" class="dropdown-item" onclick="selectLevel(this, 'Beginner')">Beginner</a>
+                    <a href="#" class="dropdown-item" onclick="selectLevel(this, 'Intermediate')">Intermediate</a>
+                    <a href="#" class="dropdown-item" onclick="selectLevel(this, 'Advanced')">Advanced</a>
+                </div>
+            </div>
+
+            <div class="category-filters">
+                <button class="btn-filter category-filter active">All</button>
+                <button class="btn-filter category-filter">Business</button>
+                <button class="btn-filter category-filter">Sales & Marketing</button>
+                <button class="btn-filter category-filter">Data Analytics</button>
+                <button class="btn-filter category-filter">Data Science</button>
+                <button class="btn-filter category-filter">Healthcare</button>
+            </div>
+        </div>
+        
+        <div class="roles-grid">
+            
+            <div class="role-card" onclick="window.location.href='Course1.html'">
+                <div class="role-image-box">
+                    <div class="semicircle-bg blue-semicircle"></div>
+                    <img src="images/whiteshirtboy.png" alt="Data Analyst" class="role-profile-img">
+                </div>
+                <h3 class="role-title">Data Analyst</h3>
+                <p class="role-description">
+                    A Data Analyst collects, cleans, and interprets data to provide actionable insights. They use tools like Excel, SQL, and Tableau to analyze trends and help businesses make data-driven decisions.
+                </p>
+                <p class="role-if-you-like">
+                    If you like: <span>Analyzing data to find insights.</span>
+                </p>
+            </div>
+            
+            <div class="role-card">
+                <div class="role-image-box">
+                    <div class="semicircle-bg green-semicircle"></div>
+                    <img src="images/yellowcurlgirl.png" alt="Project Manager" class="role-profile-img">
+                </div>
+                <h3 class="role-title">Project Manager</h3>
+                <p class="role-description">
+                    A Project Manager plans, coordinates, and delivers projects on time and within budget. They manage resources, risks, and stakeholder communication to ensure successful project outcomes.
+                </p>
+                <p class="role-if-you-like">
+                    If you like: <span>Planning and executing.</span>
+                </p>
+            </div>
+            
+            <div class="role-card">
+                <div class="role-image-box">
+                    <div class="semicircle-bg blue-semicircle"></div>
+                    <img src="images/blackshirtboy.png" alt="Graphic Designer" class="role-profile-img">
+                </div>
+                <h3 class="role-title">Graphic Designer</h3>
+                <p class="role-description">
+                    A Graphic Designer creates visual concepts to communicate ideas that inspire, inform, or captivate consumers. They use software like Adobe Illustrator and Photoshop to design web graphics, advertisements.
+                </p>
+                <p class="role-if-you-like">
+                    If you like: <span>Creating visually appealing content.</span>
+                </p>
+            </div>
+
+
+             <div class="role-card">
+                <div class="role-image-box">
+                    <div class="semicircle-bg blue-semicircle"></div>
+                    <img src="images/yellowgirl.png" alt="Graphic Designer" class="role-profile-img">
+                </div>
+                <h3 class="role-title">Graphic Designer</h3>
+                <p class="role-description">
+                    A Graphic Designer creates visual concepts to communicate ideas that inspire, inform, or captivate consumers. They use software like Adobe Illustrator and Photoshop to design web graphics, advertisements.
+                </p>
+                <p class="role-if-you-like">
+                    If you like: <span>Creating visually appealing content.</span>
+                </p>
+            </div>
+            
+
+             <div class="role-card">
+                <div class="role-image-box">
+                    <div class="semicircle-bg blue-semicircle"></div>
+                    <img src="images/blueshirtboy.png" alt="Graphic Designer" class="role-profile-img">
+                </div>
+                <h3 class="role-title">Graphic Designer</h3>
+                <p class="role-description">
+                    A Graphic Designer creates visual concepts to communicate ideas that inspire, inform, or captivate consumers. They use software like Adobe Illustrator and Photoshop to design web graphics, advertisements.
+                </p>
+                <p class="role-if-you-like">
+                    If you like: <span>Creating visually appealing content.</span>
+                </p>
+            </div>
+
+             <div class="role-card">
+                <div class="role-image-box">
+                    <div class="semicircle-bg blue-semicircle"></div>
+                    <img src="images/blackshirtboy.png" alt="Graphic Designer" class="role-profile-img">
+                </div>
+                <h3 class="role-title">Graphic Designer</h3>
+                <p class="role-description">
+                    A Graphic Designer creates visual concepts to communicate ideas that inspire, inform, or captivate consumers. They use software like Adobe Illustrator and Photoshop to design web graphics, advertisements.
+                </p>
+                <p class="role-if-you-like">
+                    If you like: <span>Creating visually appealing content.</span>
+                </p>
+            </div>
+            </div>
+    </div>
+</section>
+
+<section class="webwave-purpose-section">
+    <div class="purpose-container">
+        <div class="purpose-banner green-bg-block">
+            <h3 class="purpose-title">What brings you to webwave today?</h3>
+            <div class="purpose-buttons">
+                <button class="btn-purpose">Start my carrer</button>
+                <button class="btn-purpose">Change my carrer</button>
+                <button class="btn-purpose">Grow in my current role</button>
+                <button class="btn-purpose">Explore topics outside of work</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="resources-container">
+        <h3 class="resources-heading">Career Resources</h3>
+        <div class="resources-tag-filters">
+            <button class="btn-resource-tag active-tag">Featured</button>
+            <button class="btn-resource-tag">Data Science</button>
+            <button class="btn-resource-tag">IT & Software</button>
+            <button class="btn-resource-tag">Business</button>
+        </div>
+
+        <div class="resource-cards-grid">
+            
+            <div class="resource-card dark-green-bg-card">
+                <h4 class="card-title">What Does a Data Scientist Do? Your 2025 Career Guide</h4>
+                <p class="card-excerpt">A Data Scientist uses complex algorithms and statistical modeling to find trends in data, developing predictive models to help businesses make decisions.</p>
+                <span class="card-date">May 21, 2025</span>
+            </div>
+            
+            <div class="resource-card dark-green-bg-card">
+                <h4 class="card-title">What is a Project Manager? A Career Guide</h4>
+                <p class="card-excerpt">Project Managers oversee all phases of a project, from planning and execution to managing budgets, resources, and stakeholder expectations.</p>
+                <span class="card-date">May 21, 2025</span>
+            </div>
+
+            <div class="resource-card dark-green-bg-card">
+                <h4 class="card-title">What Does a Web Developer Do?</h4>
+                <p class="card-excerpt">Web developers build and maintain websites, handling everything from site layout and user interface to functionality and database interaction.</p>
+                <span class="card-date">May 21, 2025</span>
+            </div>
+
+            <div class="resource-card dark-green-bg-card">
+                <h4 class="card-title">What Does a UX Designer Do?</h4>
+                <p class="card-excerpt">UX Designers improve the usability, accessibility, and pleasure provided in the interaction between the user and the product. They focus on the user journey.</p>
+                <span class="card-date">May 21, 2025</span>
+            </div>
+            
+        </div>
+        
+        <button class="btn-show-more blue-bg-block">Show more</button>
+    </div>
+</section>
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-col about-col">
+            <h4 class="footer-heading">About</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">About us</a></li>
+                <li><a href="#" class="footer-link">Careers</a></li>
+                <li><a href="#" class="footer-link">Contact us</a></li>
+                <li><a href="#" class="footer-link">Blog</a></li>
+                <li><a href="#" class="footer-link">Investors</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col careers-col">
+            <h4 class="footer-heading">In- Demand careers</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Data Scientist</a></li>
+                <li><a href="#" class="footer-link">Full Stack Web Developer</a></li>
+                <li><a href="#" class="footer-link">Cloud Engineer</a></li>
+                <li><a href="#" class="footer-link">Project Manager</a></li>
+                <li><a href="#" class="footer-link">Game Developer</a></li>
+                <li><a href="#" class="footer-link">See all Career Accelerators</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col subjects-col">
+            <h4 class="footer-heading">Subjects</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">AI</a></li>
+                <li><a href="#" class="footer-link">Cloud computing</a></li>
+                <li><a href="#" class="footer-link">Code foundations</a></li>
+                <li><a href="#" class="footer-link">Computer science</a></li>
+                <li><a href="#" class="footer-link">Cybersecurity</a></li>
+                <li><a href="#" class="footer-link">Data analytics</a></li>
+                <li><a href="#" class="footer-link">Data science</a></li>
+                <li><a href="#" class="footer-link">Data visualization</a></li>
+                <li><a href="#" class="footer-link">Developer tools</a></li>
+                <li><a href="#" class="footer-link">DevOps</a></li>
+                <li><a href="#" class="footer-link">Game development</a></li>
+                <li><a href="#" class="footer-link">IT</a></li>
+                <li><a href="#" class="footer-link">Machine learning</a></li>
+                <li><a href="#" class="footer-link">Math</a></li>
+                <li><a href="#" class="footer-link">Mobile development</a></li>
+                <li><a href="#" class="footer-link">Web design</a></li>
+                <li><a href="#" class="footer-link">Web development</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col discover-col">
+            <h4 class="footer-heading">Discover Webwave</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Get the app</a></li>
+                <li><a href="#" class="footer-link">Teach on webwave</a></li>
+                <li><a href="#" class="footer-link">Plans and Pricing</a></li>
+                <li><a href="#" class="footer-link">Affiliate</a></li>
+                <li><a href="#" class="footer-link">Help and Support</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col legal-col">
+            <h4 class="footer-heading">Legal & Accessibility</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Accessibility statement</a></li>
+                <li><a href="#" class="footer-link">Privacy policy</a></li>
+                <li><a href="#" class="footer-link">Sitemap</a></li>
+                <li><a href="#" class="footer-link">Terms</a></li>
+            </ul>
+        </div>
+    </div>
+    </footer>
+  <script src="JS/scriptfirst.js"> </script>
+  <script src="JS/script.js"></script>
+  <script src="JS/start.js"></script>
+  <script src="JS/script1.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webwave</title>
+  <link rel="stylesheet" href="CSS/contact.css"> 
+  
+</head>
+<body>
+
+  
+  <!-- Navbar -->
+  <div class="top-navbar">
+    <div class="nav-logo">Webwave</div>
+    <!-- 🔍 Search Bar -->
+  <div class="search-bar">
+    <input type="text" placeholder="Search...">
+    <button type="button">Search</button>
+  </div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="Course.html">Courses</a>
+      <a href="Live.html">Live Learning</a>
+      <a href="Plans.html">Plans</a>
+      <a href="About.html">About</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn-login" onclick="openPopup('login')">Log In</button>
+      <button class="btn-signup" onclick="openPopup('signup')">Sign Up</button>
+    </div>
+  </div>
+
+  
+
+  <!-- Login Popup -->
+  <div class="popup-overlay" id="loginPopup">
+    <div class="popup-box">
+      <span class="popup-close" onclick="closePopup('login')">&times;</span>
+      <div class="popup-left">
+        <img src="images/loginleft.png" alt="Login Illustration">
+      </div>
+      <div class="popup-right">
+        <h2>Log in to continue your learning journey</h2>
+        <input type="email" placeholder="Enter email">
+        <button class="popup-btn">Continue with Mail</button>
+        <p style="text-align:center; margin:15px 0;">Other Login Options</p>
+        <div class="social-buttons">
+          <button class="btn-google">Continue with Google</button>
+          <button class="btn-facebook">Continue with Facebook</button>
+          <button class="btn-apple">Continue with Apple</button>
+        </div>
+        <p style="text-align:center; margin-top:10px;">Don't have an account? 
+          <a href="#" onclick="switchPopup()">Sign Up</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Signup Popup -->
+  <div class="popup-overlay" id="signupPopup">
+    <div class="popup-box">
+      <span class="popup-close" onclick="closePopup('signup')">&times;</span>
+      <div class="popup-left">
+        <img src="images/loginleft.png" alt="Signup Illustration">
+      </div>
+      <div class="popup-right">
+        <h2>Sign in to continue your learning journey</h2>
+        <input type="text" placeholder="Enter First Name">
+        <input type="text" placeholder="Enter Last Name">
+        <input type="email" placeholder="Enter Email">
+        <button class="popup-btn">Sign In</button>
+        <p style="text-align:center; margin-top:10px;">Already have an account? 
+          <a href="#" onclick="switchPopup()">Log In</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+
+  <section class="contact-us-page">
+    <div class="contact-header-text">
+        <h1 class="contact-main-title">Contact us</h1>
+        <p class="contact-subtext">
+            The quickest way to get in touch with us is by using the contact information below.
+        </p>
+    </div>
+
+    <div class="contact-info-box-wrapper">
+        <div class="contact-info-box">
+            <p>
+                <strong>Contact:</strong> 
+                <a href="tel:281738926" class="contact-phone">281738926</a>
+            </p>
+            <p>
+                <strong>Email:</strong> 
+                <a href="mailto:support@webwave.cpm" class="contact-email">support@webwave.cpm</a>
+            </p>
+            <a href="#" class="help-center-link">Help Centre</a>
+        </div>
+    </div>
+
+    <div class="office-location-section">
+        <h2 class="office-section-title">Our Office</h2>
+        
+        <div class="office-locations-grid">
+            <div class="location-card">
+                <div class="location-image-wrapper">
+                    <img src="images/office-locations-mumbai.jpg" alt="Night view of Mumbai, India" class="location-image">
+                </div>
+                <h3 class="location-name">Mumbai, India</h3>
+            </div>
+
+            <div class="location-card">
+                <div class="location-image-wrapper">
+                    <img src="images/road.png" alt="City view of San Francisco, CA" class="location-image">
+                </div>
+                <h3 class="location-name">San Francisco, CA</h3>
+            </div>
+
+            <div class="location-card">
+                <div class="location-image-wrapper">
+                    <img src="images/bridge.jpeg" alt="Bridge view of Gurgaon, India" class="location-image">
+                </div>
+                <h3 class="location-name">Gurgaon, India</h3>
+            </div>
+        </div>
+    </div>
+
+    <div class="origins-section">
+        <h2 class="origins-section-title">Our origins</h2>
+        <p class="origins-paragraph">
+            Growing up in a small Turkish village, Udemy founder Eren Bali had few educational opportunities — until he got a computer. Fueled by his dream to compete in mathematics, he used the internet to learn his way to a silver medal in the International Math Olympiad.
+        </p>
+        <p class="origins-paragraph">
+            After learning online changed his life, Eren partnered with co-founders Oktay Caglar and Gagan Biyani to achieve a common goal: to make quality education accessible to all.
+        </p>
+    </div>
+</section>
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-col about-col">
+            <h4 class="footer-heading">About</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">About us</a></li>
+                <li><a href="#" class="footer-link">Careers</a></li>
+                <li><a href="#" class="footer-link">Contact us</a></li>
+                <li><a href="#" class="footer-link">Blog</a></li>
+                <li><a href="#" class="footer-link">Investors</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col careers-col">
+            <h4 class="footer-heading">In- Demand careers</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Data Scientist</a></li>
+                <li><a href="#" class="footer-link">Full Stack Web Developer</a></li>
+                <li><a href="#" class="footer-link">Cloud Engineer</a></li>
+                <li><a href="#" class="footer-link">Project Manager</a></li>
+                <li><a href="#" class="footer-link">Game Developer</a></li>
+                <li><a href="#" class="footer-link">See all Career Accelerators</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col subjects-col">
+            <h4 class="footer-heading">Subjects</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">AI</a></li>
+                <li><a href="#" class="footer-link">Cloud computing</a></li>
+                <li><a href="#" class="footer-link">Code foundations</a></li>
+                <li><a href="#" class="footer-link">Computer science</a></li>
+                <li><a href="#" class="footer-link">Cybersecurity</a></li>
+                <li><a href="#" class="footer-link">Data analytics</a></li>
+                <li><a href="#" class="footer-link">Data science</a></li>
+                <li><a href="#" class="footer-link">Data visualization</a></li>
+                <li><a href="#" class="footer-link">Developer tools</a></li>
+                <li><a href="#" class="footer-link">DevOps</a></li>
+                <li><a href="#" class="footer-link">Game development</a></li>
+                <li><a href="#" class="footer-link">IT</a></li>
+                <li><a href="#" class="footer-link">Machine learning</a></li>
+                <li><a href="#" class="footer-link">Math</a></li>
+                <li><a href="#" class="footer-link">Mobile development</a></li>
+                <li><a href="#" class="footer-link">Web design</a></li>
+                <li><a href="#" class="footer-link">Web development</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col discover-col">
+            <h4 class="footer-heading">Discover Webwave</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Get the app</a></li>
+                <li><a href="#" class="footer-link">Teach on webwave</a></li>
+                <li><a href="#" class="footer-link">Plans and Pricing</a></li>
+                <li><a href="#" class="footer-link">Affiliate</a></li>
+                <li><a href="#" class="footer-link">Help and Support</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col legal-col">
+            <h4 class="footer-heading">Legal & Accessibility</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Accessibility statement</a></li>
+                <li><a href="#" class="footer-link">Privacy policy</a></li>
+                <li><a href="#" class="footer-link">Sitemap</a></li>
+                <li><a href="#" class="footer-link">Terms</a></li>
+            </ul>
+        </div>
+    </div>
+    </footer>
+  <script src="JS/scriptfirst.js"> </script>
+  <script src="JS/script.js"></script>
+  <script src="JS/starttrail.js"></script>
+  <script src="JS/script1.js"></script>
+
+</body>
+</html>

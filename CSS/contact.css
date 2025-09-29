@@ -1,0 +1,652 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+    }
+
+    /* Navbar */
+    .top-navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 8%;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .nav-logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #0ca36b;
+    }
+/* Search bar styling */
+.search-bar {
+  display: flex;
+  align-items: center;
+  margin-left: 10px; /* space from logo */
+}
+
+.search-bar input {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px 0 0 20px;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-bar button {
+  padding: 6px 12px;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 0 20px 20px 0;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.search-bar button:hover {
+  background-color: #45a049;
+}
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #222;
+      font-weight: 500;
+    }
+ .nav-links .active{
+    color: #3498db;
+ }
+    .nav-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn-login, .btn-signup {
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .btn-login {
+      background: #0ca36b;
+      color: #fff;
+    }
+
+    .btn-signup {
+      background:#0ca36b ;
+      color: #fff;
+    }
+     /* Popup */
+    .popup-overlay {
+      display: none; /* ✅ hidden by default */
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+    }
+
+    .popup-box {
+      background: #fff;
+      border-radius: 12px;
+      max-width: 800px;
+      width: 95%;
+      display: flex;
+      flex-wrap: wrap;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .popup-left {
+        clip-path: polygon(50% 0%, 90% 20%, 100% 60%, 75% 100%, 25% 100%, 0% 60%, 10% 20%);
+      flex: 1;
+      background: #0ca36b;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Circle design inside popup */
+    .popup-left::before,
+    .popup-left::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.3);
+      z-index: 0;
+    }
+
+    .popup-left::before {
+      width: 120px;
+      height: 120px;
+      top: 20px;
+      left: 20px;
+    }
+
+    .popup-left::after {
+      width: 180px;
+      height: 180px;
+      bottom: 30px;
+      right: 30px;
+    }
+
+    .popup-left img {
+      max-width: 80%;
+      height: auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .popup-right {
+      flex: 1;
+      padding: 30px;
+    }
+
+    .popup-right h2 {
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .popup-right input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    .popup-btn {
+      width: 100%;
+      padding: 12px;
+      background: #0ca36b;
+      border: none;
+      color: #fff;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* Social buttons */
+    .social-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .btn-google {
+      background: #db4437;
+      color: #fff;
+      border: none;
+      padding: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .btn-facebook {
+      background: #4267B2;
+      color: #fff;
+      border: none;
+      padding: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .btn-apple {
+      background: #000;
+      color: #fff;
+      border: none;
+      padding: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .popup-close {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      font-size: 20px;
+      cursor: pointer;
+      color: #fff;
+      background: #222;
+      border-radius: 50%;
+      padding: 5px 10px;
+      z-index: 10;
+    }
+
+    .course-section {
+    padding: 40px 0;
+    background-color: var(--color-text-light);
+}
+/* ========================================================================= */
+/* 14. Contact Us Page (contact us 1.jpg) */
+/* ========================================================================= */
+
+.contact-us-page {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+/* --- Header Text --- */
+.contact-header-text {
+    margin-bottom: 40px;
+}
+
+.contact-main-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.contact-subtext {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* --- Contact Info Box --- */
+.contact-info-box-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+.contact-info-box {
+    border: 1px solid #a5a4a4;
+    border-radius: 8px;
+    padding: 30px 50px;
+    max-width: 450px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.contact-info-box p {
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+.contact-info-box strong {
+    font-weight: 600;
+    color: #333;
+}
+
+.contact-phone,
+.contact-email,
+.help-center-link {
+    color: #4267B2; /* Assuming blue for links */
+    text-decoration: none;
+    transition: text-decoration 0.2s;
+}
+
+.contact-phone:hover,
+.contact-email:hover,
+.help-center-link:hover {
+    text-decoration: underline;
+}
+
+.help-center-link {
+    display: inline-block;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+/* --- Office Location Section --- */
+.office-location-section {
+    margin-bottom: 60px;
+}
+
+.office-section-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.office-locations-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.location-card {
+    flex: 1;
+    max-width: 350px;
+}
+
+.location-image-wrapper {
+    /* Set an aspect ratio for the image container */
+    position: relative;
+    padding-bottom: 75%; /* 4:3 Aspect Ratio (3/4 * 100) based on image visual */
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.location-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.location-name {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+}
+
+/* --- Our Origins Section --- */
+.origins-section {
+    max-width: 800px;
+    margin: 0 auto 60px;
+    padding: 0 10px;
+    text-align: center;
+}
+
+.origins-section-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.origins-paragraph {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 25px;
+}
+/* ========================================================================= */
+/* 7. Footer Section (footer section.jpg) */
+/* ========================================================================= */
+:root {
+    --color-primary-green: #28a745; /* Main green color */
+    --color-dark-green: #2e8b57; /* Slightly darker green for the shape */
+    --color-text-dark: #333;
+    --color-text-light: #fff;
+    --color-border-grey: #ddd;
+    --color-bg-light: #f8f9fa;
+}
+.site-footer {
+    background-color: var(--color-primary-green); /* Use the green from the testimonials header */
+    color: var(--color-text-light);
+    padding: 50px 5%;
+    margin-top: 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+.footer-col {
+    /* Base flex property for desktop. Adjusts for the long 'Subjects' column */
+    flex: 1;
+    min-width: 150px; 
+}
+
+.subjects-col {
+    flex: 1.5; /* Give the longest column more space */
+}
+
+.footer-heading {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: var(--color-text-light);
+    /* Letter spacing from image */
+    letter-spacing: 0.5px; 
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-link {
+    color: var(--color-text-light);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: text-decoration 0.2s;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+}
+/* --- Responsiveness --- */
+@media (max-width: 992px) {
+    .learner-benefits-card {
+        padding: 30px;
+    }
+    .benefits-text {
+        font-size: 1.3rem;
+    }
+    .green-background-shape {
+        width: 350px;
+        height: 350px;
+        right: -80px;
+        bottom: -80px;
+    }
+     .plans-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .plan-card {
+        max-width: 450px;
+        width: 90%;
+    }
+    .testimonials-container {
+        justify-content: flex-start;
+        padding: 0 5% 40px;
+    }
+    .testimonial-card {
+        min-width: 280px;
+    }
+     .footer-container {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+    
+    .footer-col {
+        /* On tablet, make columns take up half the width for a 2-column layout */
+        flex-basis: calc(50% - 20px);
+        min-width: unset;
+    }
+    
+    .subjects-col {
+        /* Keep subjects wider if possible, or let it fall naturally */
+        flex-basis: calc(50% - 20px); 
+    }
+    
+    /* Ensure Legal & Accessibility and Discover Webwave stay together if space allows */
+    .legal-col, .discover-col {
+        /* If they wrap to the next line, they should take full width */
+        flex-basis: calc(50% - 20px);
+    }
+     .office-locations-grid {
+        /* Allow the cards to wrap to two rows if space is tight */
+        flex-wrap: wrap;
+    }
+    .location-card {
+        /* On tablet, make two cards fit per row */
+        flex: 0 0 calc(50% - 20px); 
+        max-width: none;
+    }
+}
+    @media (max-width: 768px) {
+      .popup-box {
+        flex-direction: column;
+      }
+
+      .popup-left {
+        display: none;
+      }
+        .search-title {
+        font-size: 1.6rem;
+    }
+    .search-bar-container {
+        max-width: 90%;
+    }
+    .search-input {
+        padding: 12px 15px 12px 45px;
+        font-size: 0.95rem;
+    }
+    .search-icon {
+        left: 15px;
+        font-size: 1rem;
+    }
+    .filter-tags {
+        gap: 8px;
+        padding: 0 5%;
+    }
+    .tag {
+        font-size: 0.85rem;
+        padding: 7px 15px;
+    }
+
+    .learner-benefits-card {
+        flex-direction: column; /* Stack content and image vertically */
+        text-align: center;
+        padding: 30px 20px;
+        gap: 20px;
+    }
+    .benefits-content {
+        max-width: 100%;
+        order: 2; /* Content after image on small screens */
+    }
+    .benefits-text {
+        font-size: 1.2rem;
+    }
+    .benefits-image-container {
+        order: 1; /* Image first on small screens */
+        max-width: 100%;
+        height: 200px; /* Fixed height for image container */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .benefits-image {
+        max-height: 100%;
+        width: auto;
+    }
+    .green-background-shape {
+        /* Adjust shape for mobile */
+        width: 250px;
+        height: 250px;
+        right: -50px;
+        bottom: -50px;
+        transform: scaleX(0.8) rotate(10deg); /* Less aggressive rotation */
+    }
+    .section-heading {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+    .plan-card {
+        padding: 20px;
+    }
+    .plan-price {
+        font-size: 1.8rem;
+    }
+    .testimonials-header {
+        padding: 20px 5%;
+    }
+    .testimonials-header .section-heading {
+        font-size: 1.5rem;
+    }
+     .site-footer {
+        padding: 40px 5%;
+    }
+    
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .footer-col {
+        /* Each column takes the full width on mobile */
+        flex-basis: 100%;
+        min-width: unset;
+    }
+    
+    .footer-heading {
+        margin-bottom: 15px;
+        font-size: 1.2rem;
+    }
+    .contact-main-title {
+        font-size: 2rem;
+    }
+    
+    .contact-subtext {
+        font-size: 1rem;
+    }
+
+    .office-locations-grid {
+        /* Stack cards vertically on mobile */
+        flex-direction: column;
+        gap: 40px;
+    }
+    .location-card {
+        /* Full width on mobile */
+        flex: 100%;
+        max-width: 350px;
+        margin: 0 auto;
+    }
+
+    .office-section-title,
+    .origins-section-title {
+        font-size: 1.6rem;
+    }
+
+    .origins-paragraph {
+        text-align: left;
+    }
+    }
+    @media (max-width: 480px) {
+    .search-title {
+        font-size: 1.4rem;
+    }
+    .benefits-text {
+        font-size: 1rem;
+    }
+    .green-background-shape {
+        width: 200px;
+        height: 200px;
+        right: -40px;
+        bottom: -40px;
+    }
+}

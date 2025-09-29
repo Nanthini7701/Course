@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webwave</title>
+  <link rel="stylesheet" href="CSS/plan.css"> 
+  
+</head>
+<body>
+
+  
+  <!-- Navbar -->
+  <div class="top-navbar">
+    <div class="nav-logo">Webwave</div>
+    <!-- 🔍 Search Bar -->
+  <div class="search-bar">
+    <input type="text" placeholder="Search...">
+    <button type="button">Search</button>
+  </div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="Course.html">Courses</a>
+      <a href="Live.html">Live Learning</a>
+      <a href="Plans.html">Plans</a>
+      <a href="About.html">About</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn-login" onclick="openPopup('login')">Log In</button>
+      <button class="btn-signup" onclick="openPopup('signup')">Sign Up</button>
+    </div>
+  </div>
+
+
+  <!-- Login Popup -->
+  <div class="popup-overlay" id="loginPopup">
+    <div class="popup-box">
+      <span class="popup-close" onclick="closePopup('login')">&times;</span>
+      <div class="popup-left">
+        <img src="images/loginleft.png" alt="Login Illustration">
+      </div>
+      <div class="popup-right">
+        <h2>Log in to continue your learning journey</h2>
+        <input type="email" placeholder="Enter email">
+        <button class="popup-btn">Continue with Mail</button>
+        <p style="text-align:center; margin:15px 0;">Other Login Options</p>
+        <div class="social-buttons">
+          <button class="btn-google">Continue with Google</button>
+          <button class="btn-facebook">Continue with Facebook</button>
+          <button class="btn-apple">Continue with Apple</button>
+        </div>
+        <p style="text-align:center; margin-top:10px;">Don't have an account? 
+          <a href="#" onclick="switchPopup()">Sign Up</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Signup Popup -->
+  <div class="popup-overlay" id="signupPopup">
+    <div class="popup-box">
+      <span class="popup-close" onclick="closePopup('signup')">&times;</span>
+      <div class="popup-left">
+        <img src="images/loginleft.png" alt="Signup Illustration">
+      </div>
+      <div class="popup-right">
+        <h2>Sign in to continue your learning journey</h2>
+        <input type="text" placeholder="Enter First Name">
+        <input type="text" placeholder="Enter Last Name">
+        <input type="email" placeholder="Enter Email">
+        <button class="popup-btn">Sign In</button>
+        <p style="text-align:center; margin-top:10px;">Already have an account? 
+          <a href="#" onclick="switchPopup()">Log In</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <section class="pricing-plans-section">
+    <div class="plans-header">
+        <h1 class="plans-main-title">Choose a plan for success</h1>
+    </div>
+
+    <div class="pricing-grid-compare">
+        <div class="price-card single-program-card" data-plan-id="single">
+            <div class="price-card-header blue-bg-block">
+                <h2 class="plan-name">Single learning program</h2>
+                <p class="plan-tagline">Learn a single topic or skill and earn a credential</p>
+                <p class="plan-price-range">₹4,299 - ₹6,399 <span class="price-duration">/ month</span></p>
+                <p class="plan-cta">Visit an individual course or Specialization page to purchase.</p>
+            </div>
+            <div class="price-card-body">
+                <ul class="plan-features-list">
+                    <li class="feature-item"><i class="icon-check"></i> Access all courses within the learning program</li>
+                    <li class="feature-item"><i class="icon-check"></i> Earn a certificate upon completion after your trial ends</li>
+                </ul>
+                <button class="btn-plan-details" onclick="openSubscriptionPopup('single')">View Details</button>
+            </div>
+        </div>
+
+        <div class="price-card monthly-plus-card featured" data-plan-id="monthly">
+            <div class="price-card-header blue-bg-block">
+                <h2 class="plan-name">Coursera Plus Monthly</h2>
+                <p class="plan-tagline">Complete multiple courses and earn credentials in the short term</p>
+                <p class="plan-price">₹6,259 <span class="price-duration">/ month</span></p>
+                <button class="btn-main-cta green-bg-block" onclick="openSubscriptionPopup('monthly')">Start 7 day - Free trail</button>
+                <p class="plan-cancel">Cancel anytime</p>
+            </div>
+            <div class="price-card-body">
+                <ul class="plan-features-list">
+                    <li class="feature-item"><i class="icon-check"></i> Access 10,000+ courses and Specializations from 170+ leading companies and universities</li>
+                    <li class="feature-item"><i class="icon-check"></i> Learn job-relevant skills and tools with 1,000+ applied projects and hands-on labs from industry experts</li>
+                    <li class="feature-item"><i class="icon-check"></i> Choose from more than 15 Professional Certificate programs from industry leaders like Google, Facebook, and more</li>
+                </ul>
+                <button class="btn-plan-details" onclick="openSubscriptionPopup('monthly')">View Full Features</button>
+            </div>
+        </div>
+
+        <div class="price-card annual-plus-card" data-plan-id="annual">
+            <div class="price-card-header blue-bg-block">
+                <h2 class="plan-name">Coursera Plus Annual</h2>
+                <p class="plan-tagline">Combine flexibility and savings with long-term learning goals</p>
+                <p class="plan-price">₹36,599 <span class="price-duration">/ year</span></p>
+                <button class="btn-main-cta green-bg-block" onclick="openSubscriptionPopup('annual')">Try Annual</button>
+                <p class="plan-guarantee">14-day money-back guarantee</p>
+            </div>
+            <div class="price-card-body">
+                <p class="annual-bonus-text">Everything included in the monthly plan, plus:</p>
+                <ul class="plan-features-list">
+                    <li class="feature-item"><i class="icon-check"></i> Save when you pay up front for the year</li>
+                    <li class="feature-item"><i class="icon-check"></i> Enjoy maximum flexibility to achieve work/life balance and learn at your own pace</li>
+                </ul>
+                <button class="btn-plan-details" onclick="openSubscriptionPopup('annual')">View Full Features</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="popup-overlay" id="subscriptionDetailPopup">
+    <div class="popup-box subscription-detail-box">
+        <span class="popup-close" onclick="closeSubscriptionPopup()">&times;</span>
+        <h2 class="popup-plan-title" id="popupPlanTitle"></h2>
+        <div class="popup-content" id="popupContent">
+            <p>Loading details...</p>
+        </div>
+        <button class="btn-primary btn-final-checkout">Subscribe Now</button>
+    </div>
+</div>
+
+
+<section class="career-accelerator-section">
+    <div class="section-intro-header">
+        <h2 class="career-section-title">Ready to reimagine your career?</h2>
+        <p class="career-section-subtitle">Get the skills and real-world experience employers want with Career Accelerators</p>
+    </div>
+
+    <div class="career-card-scroller">
+        <div class="career-card">
+            <div class="card-visual-top blue-bg-block">
+                <img src="images/samsung.png" alt="Data Scientist" class="career-card-img">
+            </div>
+           
+        </div>
+
+        <div class="career-card">
+            <div class="card-visual-top blue-bg-block">
+                <img src="images/cisco.png" alt="Chat GPT" class="career-card-img">
+            </div>
+                   </div>
+        
+        <div class="career-card">
+            <div class="card-visual-top blue-bg-block">
+                <img src="images/ericsson.png" alt="Full Stack Developer" class="career-card-img">
+            </div>
+            
+        </div>
+
+        <div class="career-card">
+            <div class="card-visual-top blue-bg-block">
+                <img src="images/p&G.png" alt="Digital Marketer" class="career-card-img">
+            </div>
+           
+        </div>
+</section>
+
+<section class="learners-viewing-section">
+    <h2 class="viewing-section-title">Learners are viewing</h2>
+
+    <div class="course-card-slider">
+        <div class="course-listing-card" data-course-id="py100">
+            <div class="course-image-top">
+                <img src="images/pythonlogo.jpg" alt="Python Logo" class="course-logo">
+            </div>
+            <div class="course-details">
+                <h3 class="course-name">100 days of code: The complete python bro bootcamp</h3>
+                <p class="course-instructor">Dr. Anjel, Developer and lead instructer</p>
+                <div class="course-rating-row">
+                    <span class="course-rating"><i class="icon-star-filled"></i> 4.7</span>
+                    <span class="course-review-count">(378,181)</span>
+                </div>
+                <p class="course-price-old">₹539</p>
+                <p class="course-price-new">₹3,219</p>
+                <div class="best-seller-badge green-bg-block">Best seller</div>
+            </div>
+        </div>
+        
+        <div class="course-listing-card" data-course-id="fs-bootcamp">
+            <div class="course-image-top">
+                <img src="images/full-stack1200.png" alt="Full Stack" class="course-logo">
+            </div>
+            <div class="course-details">
+                <h3 class="course-name">Complete Full stact web development bootcamp</h3>
+                <p class="course-instructor">Dr. Anjel, Developer and lead instructer</p>
+                <div class="course-rating-row">
+                    <span class="course-rating"><i class="icon-star-filled"></i> 4.7</span>
+                    <span class="course-review-count">(378,181)</span>
+                </div>
+                <p class="course-price-old">₹519</p>
+                <p class="course-price-new">₹3,109</p>
+                <div class="best-seller-badge green-bg-block">Best seller</div>
+            </div>
+        </div>
+
+        <div class="course-listing-card" data-course-id="da-60">
+            <div class="course-image-top">
+                <img src="images/dataanaltics.jpg" alt="Data Analytics" class="course-logo">
+            </div>
+            <div class="course-details">
+                <h3 class="course-name">60 Days data analytics- Full courses bootcamp</h3>
+                <p class="course-instructor">Dr. Anjel, Developer and lead instructer</p>
+                <div class="course-rating-row">
+                    <span class="course-rating"><i class="icon-star-filled"></i> 4.7</span>
+                    <span class="course-review-count">(378,181)</span>
+                </div>
+                <p class="course-price-old">₹450</p>
+                <p class="course-price-new">₹2,120</p>
+                <div class="best-seller-badge green-bg-block">Best seller</div>
+            </div>
+        </div>
+
+        <div class="course-listing-card" data-course-id="bus-intro">
+            <div class="course-image-top">
+                <img src="images/business intelligence.jpg" alt="Business" class="course-logo">
+            </div>
+            <div class="course-details">
+                <h3 class="course-name">Business <i class="icon-arrow-right"></i> for develop...o</h3>
+                <p class="course-instructor">Dr. Anjel, Develop...</p>
+                <div class="course-rating-row">
+                    <span class="course-rating"><i class="icon-star-filled"></i> 4.7</span>
+                    <span class="course-review-count">(378,181)</span>
+                </div>
+                <p class="course-price-old">₹2000</p>
+                <p class="course-price-new">₹4,500</p>
+                <div class="best-seller-badge green-bg-block" style="visibility: hidden;">Best seller</div>
+            </div>
+        </div>
+        </div>
+</section>
+
+<section class="faq-section">
+    <h2 class="faq-main-title">Frequently asked question</h2>
+
+    <div class="faq-accordion-container">
+        <div class="faq-item">
+            <button class="faq-question-btn" aria-expanded="false" onclick="toggleAccordion(this)">
+                How are courses selected for the plans?
+            </button>
+            <div class="faq-answer-content">
+                <p>
+                    Each course included in our plans is curated from the 250,000+ courses in our overall catalog. 
+                    Our content experts use insights from 80 million Udemy learners to identify top-rated, relevant 
+                    courses on the most sought-after professional topics as well as a selection of personal development topics.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question-btn" aria-expanded="false" onclick="toggleAccordion(this)">
+                How is personal plan different from buying a course?
+            </button>
+            <div class="faq-answer-content">
+                <p>
+                    With Personal Plan, your learning opportunities are endless. You'll gain monthly access to our top-rated 
+                    courses, coding exercises, and practice tests in a variety of professional and personal development categories. 
+                    You can learn one skill or multiple skills at once. Alternatively, if you buy courses one at a time, 
+                    you'll get lifetime access to those courses only.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question-btn" aria-expanded="false" onclick="toggleAccordion(this)">
+                What languages does enterprise plan have content for?
+            </button>
+            <div class="faq-answer-content">
+                <p>
+                    Enterprise Plan includes our international collection of original-language content in 16 languages, 
+                    including English, Spanish, Portuguese, French, Italian, German, Indonesian, Japanese, Korean, Polish, 
+                    Russian, Turkish, Arabic, Hindi, Vietnamese, and simplified and traditional Chinese.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-col about-col">
+            <h4 class="footer-heading">About</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">About us</a></li>
+                <li><a href="#" class="footer-link">Careers</a></li>
+                <li><a href="#" class="footer-link">Contact us</a></li>
+                <li><a href="#" class="footer-link">Blog</a></li>
+                <li><a href="#" class="footer-link">Investors</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col careers-col">
+            <h4 class="footer-heading">In- Demand careers</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Data Scientist</a></li>
+                <li><a href="#" class="footer-link">Full Stack Web Developer</a></li>
+                <li><a href="#" class="footer-link">Cloud Engineer</a></li>
+                <li><a href="#" class="footer-link">Project Manager</a></li>
+                <li><a href="#" class="footer-link">Game Developer</a></li>
+                <li><a href="#" class="footer-link">See all Career Accelerators</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col subjects-col">
+            <h4 class="footer-heading">Subjects</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">AI</a></li>
+                <li><a href="#" class="footer-link">Cloud computing</a></li>
+                <li><a href="#" class="footer-link">Code foundations</a></li>
+                <li><a href="#" class="footer-link">Computer science</a></li>
+                <li><a href="#" class="footer-link">Cybersecurity</a></li>
+                <li><a href="#" class="footer-link">Data analytics</a></li>
+                <li><a href="#" class="footer-link">Data science</a></li>
+                <li><a href="#" class="footer-link">Data visualization</a></li>
+                <li><a href="#" class="footer-link">Developer tools</a></li>
+                <li><a href="#" class="footer-link">DevOps</a></li>
+                <li><a href="#" class="footer-link">Game development</a></li>
+                <li><a href="#" class="footer-link">IT</a></li>
+                <li><a href="#" class="footer-link">Machine learning</a></li>
+                <li><a href="#" class="footer-link">Math</a></li>
+                <li><a href="#" class="footer-link">Mobile development</a></li>
+                <li><a href="#" class="footer-link">Web design</a></li>
+                <li><a href="#" class="footer-link">Web development</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col discover-col">
+            <h4 class="footer-heading">Discover Webwave</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Get the app</a></li>
+                <li><a href="#" class="footer-link">Teach on webwave</a></li>
+                <li><a href="#" class="footer-link">Plans and Pricing</a></li>
+                <li><a href="#" class="footer-link">Affiliate</a></li>
+                <li><a href="#" class="footer-link">Help and Support</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col legal-col">
+            <h4 class="footer-heading">Legal & Accessibility</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Accessibility statement</a></li>
+                <li><a href="#" class="footer-link">Privacy policy</a></li>
+                <li><a href="#" class="footer-link">Sitemap</a></li>
+                <li><a href="#" class="footer-link">Terms</a></li>
+            </ul>
+        </div>
+    </div>
+    </footer>
+  <script src="JS/scriptfirst.js"> </script>
+  <script src="JS/script.js"></script>
+  <script src="JS/starttrail.js"></script>
+  <script src="JS/script1.js"></script>
+<script src="JS/plan.js"></script>
+<script src="JS/plan1.js"></script>
+</body>
+</html>

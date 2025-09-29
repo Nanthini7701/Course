@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webwave</title>
+  <link rel="stylesheet" href="CSS/about.css"> 
+  
+</head>
+<body>
+
+  
+  <!-- Navbar -->
+  <div class="top-navbar">
+    <div class="nav-logo">Webwave</div>
+    <!-- 🔍 Search Bar -->
+  <div class="search-bar">
+    <input type="text" placeholder="Search...">
+    <button type="button">Search</button>
+  </div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="Course.html">Courses</a>
+      <a href="Live.html">Live Learning</a>
+      <a href="Plans.html">Plans</a>
+      <a href="About.html">About</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn-login" onclick="openPopup('login')">Log In</button>
+      <button class="btn-signup" onclick="openPopup('signup')">Sign Up</button>
+    </div>
+  </div>
+
+ 
+
+  <!-- Login Popup -->
+  <div class="popup-overlay" id="loginPopup">
+    <div class="popup-box">
+      <span class="popup-close" onclick="closePopup('login')">&times;</span>
+      <div class="popup-left">
+        <img src="images/loginleft.png" alt="Login Illustration">
+      </div>
+      <div class="popup-right">
+        <h2>Log in to continue your learning journey</h2>
+        <input type="email" placeholder="Enter email">
+        <button class="popup-btn">Continue with Mail</button>
+        <p style="text-align:center; margin:15px 0;">Other Login Options</p>
+        <div class="social-buttons">
+          <button class="btn-google">Continue with Google</button>
+          <button class="btn-facebook">Continue with Facebook</button>
+          <button class="btn-apple">Continue with Apple</button>
+        </div>
+        <p style="text-align:center; margin-top:10px;">Don't have an account? 
+          <a href="#" onclick="switchPopup()">Sign Up</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Signup Popup -->
+  <div class="popup-overlay" id="signupPopup">
+    <div class="popup-box">
+      <span class="popup-close" onclick="closePopup('signup')">&times;</span>
+      <div class="popup-left">
+        <img src="images/loginleft.png" alt="Signup Illustration">
+      </div>
+      <div class="popup-right">
+        <h2>Sign in to continue your learning journey</h2>
+        <input type="text" placeholder="Enter First Name">
+        <input type="text" placeholder="Enter Last Name">
+        <input type="email" placeholder="Enter Email">
+        <button class="popup-btn">Sign In</button>
+        <p style="text-align:center; margin-top:10px;">Already have an account? 
+          <a href="#" onclick="switchPopup()">Log In</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!--=======About===========-->
+  <section class="about-intro-section">
+    <div class="intro-header-block green-bg-block">
+        <div class="header-content-wrapper">
+            <h2 class="intro-main-heading">Welcome to where possibilities begin</h2>
+            
+            <div class="intro-image-container">
+                <div class="hexagonal-shape"></div>
+                <img src="images/cortgirl.png" alt="Smiling business woman" class="intro-image">
+            </div>
+        </div>
+
+        <div class="cta-news-bar">
+            <a href="#" class="cta-news-link">Check Our Latest Company News!</a>
+        </div>
+    </div>
+
+    <div class="intro-text-block">
+        <h3 class="intro-text-heading">Skills are the key to unlocking potential</h3>
+        <p class="intro-paragraph">
+            Whether you want to learn a new skill, train your teams, or share what you know with the world, 
+            you're in the right place. As a leader in online learning, we're here to help you achieve your goals and transform your life.
+        </p>
+    </div>
+
+  <div class="story-video-placeholder">
+    <div class="video-responsive-container">
+     <iframe 
+    class="story-youtube-video"
+    src="https://www.youtube.com/embed/7rh1NpHfX38?autoplay=1&mute=1" 
+    title="Webwave Success Story Video" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen>
+    </iframe>
+    </div>
+  
+
+  <div class="story-text">
+                <h3 class="story-heading">Where it takes a village</h3>
+                <p class="story-paragraph">
+                    When Angela switched careers from surgery to development she had no idea the impact she'd 
+                    later have on millions of learners
+                </p>
+            </div>
+         </div>  
+
+    </div>
+</section>
+<section class="impact-stats-section green-bg-block">
+    <div class="stats-container">
+        <header class="stats-header">
+            <h2 class="stats-heading">Creating impact around the world</h2>
+            <p class="stats-subtext">
+                With our global catalog spanning the latest skills and topics, people and 
+                organizations everywhere are able to adapt to change and thrive.
+            </p>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-item">
+                <p class="stat-number">79M+</p>
+                <p class="stat-label">Learners</p>
+            </div>
+            <div class="stat-item">
+                <p class="stat-number">85K</p>
+                <p class="stat-label">Instructors</p>
+            </div>
+            <div class="stat-item">
+                <p class="stat-number">250K</p>
+                <p class="stat-label">Courses</p>
+            </div>
+            
+            <div class="stat-item course-enrollments">
+                <p class="stat-number">1.1B+</p>
+                <p class="stat-label">Course enrollments</p>
+            </div>
+            <div class="stat-item enterprise-customers">
+                <p class="stat-number">17K+</p>
+                <p class="stat-label">Enterprise customers</p>
+            </div>
+
+            <div class="stat-item languages">
+                <p class="stat-number">75</p>
+                <p class="stat-label">Languages</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="bottom-mission-text">
+    <p>
+        We help organizations of all types and sizes prepare for the path ahead — wherever it leads. Our curated 
+        collection of business and technical courses help companies, governments, and nonprofits go further by 
+        placing learning at the center of their strategies.
+    </p>
+</div>
+
+<section class="our-story-section green-bg-block">
+    <div class="story-content-wrapper">
+        <div class="story-text-column">
+            <h2 class="story-title">Our story</h2>
+            <p class="story-paragraph">
+                Coursera was founded by Daphne Koller and Andrew Ng in 2012 with a 
+                vision of providing life-transforming learning experiences to learners 
+                around the world. Today, Coursera is a global platform for online 
+                learning and career development that offers anyone, anywhere, access 
+                to online courses and degrees from leading universities and 
+                companies. Coursera became a Delaware public benefit corporation in 
+                February 2021, which means that we have a legal duty not only to our 
+                shareholders, but to also make a positive impact on society more 
+                broadly, as we continue our efforts to reduce barriers to world-class 
+                education for all. We also received B Corp certification in February 
+                2021, indicating that Coursera meets rigorous standards of social and 
+                environmental performance, accountability, and transparency.
+            </p>
+            <p class="story-paragraph bottom-text">
+                175+ million learners and more than 6,200 campuses, businesses, 
+                and governments have come to Coursera to access world-class 
+                learning—anytime, anywhere.
+            </p>
+        </div>
+
+        <div class="story-visual-column">
+            <div class="image-grid">
+               <div class="image-item top-left-image">
+                    <img src="images/smileboy.jpg" alt="Co-founder Daphne Koller" class="story-image">
+                </div>
+                <div class="image-item top-right-image">
+                    <img src="images/smilegirl.jpg" alt="Co-founder Daphne Koller" class="story-image">
+                </div>
+                
+                <div class="image-item bottom-left-image">
+                    <img src="images/smilegirl1.jpg" alt="Man standing, Andrew Ng" class="story-image">
+                </div>
+                
+                <div class="image-item bottom-right-image">
+                    <img src="images/gortboy.jpg" alt="Man smiling, Andrew Ng" class="story-image">
+                </div>
+
+                <div class="certified-badge-container">
+                    <div class="certified-badge">Certified</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-col about-col">
+            <h4 class="footer-heading">About</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">About us</a></li>
+                <li><a href="#" class="footer-link">Careers</a></li>
+                <li><a href="#" class="footer-link">Contact us</a></li>
+                <li><a href="#" class="footer-link">Blog</a></li>
+                <li><a href="#" class="footer-link">Investors</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col careers-col">
+            <h4 class="footer-heading">In- Demand careers</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Data Scientist</a></li>
+                <li><a href="#" class="footer-link">Full Stack Web Developer</a></li>
+                <li><a href="#" class="footer-link">Cloud Engineer</a></li>
+                <li><a href="#" class="footer-link">Project Manager</a></li>
+                <li><a href="#" class="footer-link">Game Developer</a></li>
+                <li><a href="#" class="footer-link">See all Career Accelerators</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col subjects-col">
+            <h4 class="footer-heading">Subjects</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">AI</a></li>
+                <li><a href="#" class="footer-link">Cloud computing</a></li>
+                <li><a href="#" class="footer-link">Code foundations</a></li>
+                <li><a href="#" class="footer-link">Computer science</a></li>
+                <li><a href="#" class="footer-link">Cybersecurity</a></li>
+                <li><a href="#" class="footer-link">Data analytics</a></li>
+                <li><a href="#" class="footer-link">Data science</a></li>
+                <li><a href="#" class="footer-link">Data visualization</a></li>
+                <li><a href="#" class="footer-link">Developer tools</a></li>
+                <li><a href="#" class="footer-link">DevOps</a></li>
+                <li><a href="#" class="footer-link">Game development</a></li>
+                <li><a href="#" class="footer-link">IT</a></li>
+                <li><a href="#" class="footer-link">Machine learning</a></li>
+                <li><a href="#" class="footer-link">Math</a></li>
+                <li><a href="#" class="footer-link">Mobile development</a></li>
+                <li><a href="#" class="footer-link">Web design</a></li>
+                <li><a href="#" class="footer-link">Web development</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col discover-col">
+            <h4 class="footer-heading">Discover Webwave</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Get the app</a></li>
+                <li><a href="#" class="footer-link">Teach on webwave</a></li>
+                <li><a href="#" class="footer-link">Plans and Pricing</a></li>
+                <li><a href="#" class="footer-link">Affiliate</a></li>
+                <li><a href="#" class="footer-link">Help and Support</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col legal-col">
+            <h4 class="footer-heading">Legal & Accessibility</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Accessibility statement</a></li>
+                <li><a href="#" class="footer-link">Privacy policy</a></li>
+                <li><a href="#" class="footer-link">Sitemap</a></li>
+                <li><a href="#" class="footer-link">Terms</a></li>
+            </ul>
+        </div>
+    </div>
+    </footer>
+  <script src="JS/scriptfirst.js"> </script>
+  <script src="JS/script.js"></script>
+  <script src="JS/starttrail.js"></script>
+  <script src="JS/script1.js"></script>
+
+</body>
+</html>
